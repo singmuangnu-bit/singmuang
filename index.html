@@ -2863,7 +2863,7 @@
       <section class="stage" id="stageDirectory">
         <div class="directory-wrap">
           <div class="dir-header">
-            <div class="dir-kicker">✦ SINGHA MUANG • SENIOR DIRECTORY ✦</div>
+            <div class="dir-kicker">✦ SINGHA MUANG • SENIOR DIRECTORY • ปีการศึกษา <span id="dirAcademicYear">2569</span> ✦</div>
             <h2 class="dir-title">ทำเนียบพี่สิงห์ม่วง มหาวิทยาลัยนเรศวร</h2>
             <p class="dir-sub">แตะที่การ์ดของพี่เพื่อดูหน้าโปรไฟล์เต็ม หรือกดที่ชื่อไอจีเพื่อไปยังหน้า Instagram ได้ทันที</p>
             <div class="dir-divider"></div>
@@ -2873,10 +2873,10 @@
             <input type="text" id="dirSearchInput" class="dir-search" placeholder="ค้นหาชื่อพี่, ไอจี, หรือคำแนะนำตัว..." />
             <div class="filter-pills" id="dirYearFilters">
               <button type="button" class="filter-pill active" data-year="ALL">ทั้งหมด</button>
-              <button type="button" class="filter-pill" data-year="ปี 2">ปี 2</button>
-              <button type="button" class="filter-pill" data-year="ปี 3">ปี 3</button>
-              <button type="button" class="filter-pill" data-year="ปี 4">ปี 4</button>
-              <button type="button" class="filter-pill" data-year="ศิษย์เก่า">ศิษย์เก่า</button>
+              <button type="button" class="filter-pill" data-year="ปี 2">ปี 2 (ปีปัจจุบัน)</button>
+              <button type="button" class="filter-pill" data-year="ปี 3">ปี 3 (ปีปัจจุบัน)</button>
+              <button type="button" class="filter-pill" data-year="ปี 4">ปี 4 (ปีปัจจุบัน)</button>
+              <button type="button" class="filter-pill" data-year="ศิษย์เก่า">🎓 ศิษย์เก่า</button>
             </div>
           </div>
 
@@ -3188,12 +3188,21 @@
           </div>
         </div>
 
+        <div class="info-card" style="border-color:#fdba74;background:linear-gradient(180deg,#fffaf5 0%,#ffffff 100%);">
+          <h4>🎓 เลื่อนชั้นปีขึ้นปีการศึกษาใหม่ (เก็บทำเนียบพี่เดิมไว้ครบ ไม่ลบคนเก่า!)</h4>
+          <p style="margin-bottom:8px;">เมื่อขึ้นปีการศึกษาใหม่ กดปุ่มด้านล่างเพียงครั้งเดียว ระบบจะย้ายชั้นปีพี่ทุกคนขึ้นอัตโนมัติ (<strong>ปี 2 → ปี 3 → ปี 4 → ศิษย์เก่า</strong>) บวกปีการศึกษา +1 และล้างเฉพาะรายชื่อน้องปี 1 เดิมเพื่อรอรับน้องรุ่นใหม่ โดยรูปและ IG ของพี่ทุกคนจะยังอยู่ในทำเนียบตลอดไป</p>
+          <div id="promoteYearPreview" class="pair-plan-banner" style="margin-bottom:10px;"></div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <button type="button" class="btn-primary" id="promoteYearBtn" style="width:auto;padding:10px 18px;font-size:0.88rem;">🎓 เลื่อนชั้นปีขึ้นปีการศึกษาใหม่</button>
+            <button type="button" class="del-btn" id="clearYearBtn" style="padding:10px 14px;">🧹 ล้างเฉพาะรายชื่อน้องปี 1 (เก็บพี่ไว้)</button>
+          </div>
+        </div>
+
         <div class="info-card">
-          <h4>💾 ส่งออกไฟล์เว็บ & การส่งต่อให้รุ่นน้องปีถัดไป</h4>
-          <p style="margin-bottom:10px;">ไฟล์ <code>index.html</code> ที่ดาวน์โหลดจะฝังลิงก์ Google Sheets ไว้ข้างใน เมื่ออัปขึ้น GitHub Pages / Netlify แล้ว เพื่อนและน้องทุกคนจะใช้ฐานข้อมูลเดียวกันทันที ส่วนปีถัดไปให้กดทำสำเนา Sheets เก็บประวัติรุ่นเก่าก่อน แล้วกดล้างรายชื่อขึ้นปีใหม่ด้านล่าง</p>
+          <h4>💾 ส่งออกไฟล์เว็บ & เครื่องมือทดสอบ</h4>
+          <p style="margin-bottom:10px;">ไฟล์ <code>index.html</code> ที่ดาวน์โหลดจะฝังลิงก์ Google Sheets ไว้ข้างใน เมื่ออัปขึ้น GitHub Pages / Netlify แล้ว เพื่อนและน้องทุกคนจะใช้ฐานข้อมูลเดียวกันทันที</p>
           <div style="display:flex;gap:8px;flex-wrap:wrap;">
             <button type="button" class="btn-primary" id="downloadHtmlBtn" style="width:auto;padding:10px 18px;font-size:0.88rem;">⬇️ ดาวน์โหลดไฟล์ index.html</button>
-            <button type="button" class="del-btn" id="clearYearBtn" style="padding:10px 14px;">🧹 ล้างรายชื่อขึ้นปีการศึกษาใหม่</button>
             <button type="button" class="mini-btn" id="resetDefaultBtn">↺ ใส่ข้อมูลตัวอย่าง (ทดสอบ)</button>
           </div>
         </div>
@@ -3753,6 +3762,7 @@
     let authRole = sessionStorage.getItem(SS_ROLE) || ""; // "" | "senior" | "staff"
     let authPasscode = sessionStorage.getItem(SS_PASS) || "";
     let publicConfig = {
+      academicYear: "2569",
       defaultMeetup: "พบกันวันเฉลยสายรหัส ณ คณะสังคมศาสตร์ ม.นเรศวร",
       showDemoChips: false
     };
@@ -4309,6 +4319,7 @@
         }).sort((a, b) => (b.updatedAt || 0) - (a.updatedAt || 0));
       }
       if (data.config && typeof data.config === "object") {
+        if (data.config.academicYear) publicConfig.academicYear = String(data.config.academicYear).trim();
         if (data.config.defaultMeetup) publicConfig.defaultMeetup = String(data.config.defaultMeetup);
         if (typeof data.config.showDemoChips === "boolean") publicConfig.showDemoChips = data.config.showDemoChips;
       }
@@ -4456,11 +4467,14 @@
         });
       }
       document.getElementById("promoSeniorCount").textContent = seniorsData.length;
+      const dirYearEl = document.getElementById("dirAcademicYear");
+      if (dirYearEl) dirYearEl.textContent = publicConfig.academicYear || "2569";
       renderDirectory();
       renderSeniorTable();
       renderStudentTable();
       renderMyNongsTab();
       renderPairingTab();
+      renderPromotePreview();
     }
 
     function applyRoleUI() {
@@ -4676,13 +4690,50 @@
     const profileModal = document.getElementById("profileModal");
     let viewingSeniorIg = "";
 
+    function formatSeniorYearBadge(year) {
+      const y = String(year || "").trim();
+      const ac = String(publicConfig.academicYear || "2569").trim();
+      if (y === "ปี 2" || y === "ปี 3" || y === "ปี 4") {
+        return `${y} • ปีปัจจุบัน ${ac}`;
+      }
+      if (y === "ศิษย์เก่า") return "🎓 ศิษย์เก่า";
+      return y || "รุ่นพี่สิงห์ม่วง";
+    }
+
+    function promoteYearLabelLocal(year) {
+      const y = String(year || "").trim();
+      if (y === "ปี 2") return "ปี 3";
+      if (y === "ปี 3") return "ปี 4";
+      if (y === "ปี 4") return "ศิษย์เก่า";
+      if (y === "ศิษย์เก่า") return "ศิษย์เก่า";
+      return y || "ปี 3";
+    }
+
+    function renderPromotePreview() {
+      const el = document.getElementById("promoteYearPreview");
+      if (!el) return;
+      const curAc = parseInt(String(publicConfig.academicYear || "2569").replace(/\D+/g, ""), 10) || 2569;
+      const nextAc = curAc + 1;
+      const c2 = seniorsData.filter(s => s.year === "ปี 2").length;
+      const c3 = seniorsData.filter(s => s.year === "ปี 3").length;
+      const c4 = seniorsData.filter(s => s.year === "ปี 4").length;
+      const cAlum = seniorsData.filter(s => s.year === "ศิษย์เก่า").length;
+      el.innerHTML = `
+        📅 <strong>ปีการศึกษาปัจจุบัน: ${curAc}</strong> → หากกดเลื่อนชั้นจะขึ้นเป็น <strong>ปีการศึกษา ${nextAc}</strong><br/>
+        • ปี 2 → ปี 3: <strong>${c2} คน</strong> &nbsp;|&nbsp;
+        ปี 3 → ปี 4: <strong>${c3} คน</strong> &nbsp;|&nbsp;
+        ปี 4 → ศิษย์เก่า: <strong>${c4} คน</strong> &nbsp;|&nbsp;
+        ศิษย์เก่า (คงเดิม): <strong>${cAlum} คน</strong><br/>
+        • น้องปี 1 ที่จะล้างเพื่อรอรับรุ่นใหม่: <strong>${studentsData.length} คน</strong> *(พี่ทุกคนในทำเนียบไม่หาย!)*`;
+    }
+
     function openSeniorProfile(s) {
       const ig = cleanIg(s.ig);
       viewingSeniorIg = ig;
       document.getElementById("profAvatar").innerHTML = s.photo
         ? `<img class="sen-avatar-img" src="${esc(s.photo)}" alt="${esc(s.name)}" />`
         : `<div class="sen-avatar-fallback"><span class="nu-logo" aria-hidden="true"></span></div>`;
-      document.getElementById("profYear").textContent = s.year || "รุ่นพี่สิงห์ม่วง";
+      document.getElementById("profYear").textContent = formatSeniorYearBadge(s.year);
       document.getElementById("profName").textContent = s.name;
       document.getElementById("profBio").textContent = s.bio || "ยินดีต้อนรับน้องใหม่สิงห์ม่วง มหาวิทยาลัยนเรศวรทุกคน!";
       document.getElementById("profIgLink").href = `https://www.instagram.com/${encodeURIComponent(ig)}/`;
@@ -4728,7 +4779,7 @@
         el.setAttribute("tabindex", "0");
         el.innerHTML = `
           <div class="sen-avatar-ring">${av}</div>
-          <span class="sen-year">${esc(s.year || "รุ่นพี่สิงห์ม่วง")}</span>
+          <span class="sen-year">${esc(formatSeniorYearBadge(s.year))}</span>
           <h3 class="sen-name">${esc(s.name)}</h3>
           <p class="sen-bio" style="margin-top:8px;">${esc(s.bio || "ยินดีต้อนรับน้องใหม่สิงห์ม่วง มน.!")}</p>
           <div class="sen-card-foot">
@@ -4839,7 +4890,7 @@
         const av = s.photo ? `<img class="tbl-av" src="${esc(s.photo)}" alt="" />` : `<span class="tbl-av tbl-av-logo" aria-hidden="true"></span>`;
         tr.innerHTML = `
           <td>${av}<strong>${esc(s.name)}</strong></td>
-          <td>${esc(s.year)}</td>
+          <td>${esc(formatSeniorYearBadge(s.year))}</td>
           <td>@${esc(ig)}</td>
           <td><span class="status-pill ${myCount ? "ready" : "unassigned"}">${myCount} คน</span></td>
           <td><button type="button" class="edit-btn">แก้</button>${canDelete ? `<button type="button" class="del-btn">ลบ</button>` : ""}</td>`;
@@ -6063,17 +6114,62 @@
       updateDbStatusUI(false); showToast("ตัดการเชื่อมต่อ Google Sheets แล้ว");
     };
     document.getElementById("downloadHtmlBtn").onclick = downloadHtml;
-    document.getElementById("clearYearBtn").onclick = async () => {
+    document.getElementById("promoteYearBtn").onclick = async () => {
       if (!isStaff()) return showToast("สงวนสิทธิ์เฉพาะสตาฟเท่านั้น");
-      if (!confirm("⚠️ ยืนยันการล้างรายชื่อพี่และน้องทั้งหมดเพื่อเริ่มปีการศึกษาใหม่ใช่ไหม?\n(แนะนำให้ทำสำเนาไฟล์ Google Sheets เก็บประวัติรุ่นเก่าก่อนกด!)")) return;
-      seniorsData = [];
+      const curAc = parseInt(String(publicConfig.academicYear || "2569").replace(/\D+/g, ""), 10) || 2569;
+      const nextAc = String(curAc + 1);
+      const c2 = seniorsData.filter(s => s.year === "ปี 2").length;
+      const c3 = seniorsData.filter(s => s.year === "ปี 3").length;
+      const c4 = seniorsData.filter(s => s.year === "ปี 4").length;
+      const cAlum = seniorsData.filter(s => s.year === "ศิษย์เก่า").length;
+      const msg = [
+        `🎓 ยืนยันการเลื่อนชั้นปีจากปีการศึกษา ${curAc} → ${nextAc} ใช่ไหม?`,
+        `• ปี 2 → ปี 3 : ${c2} คน`,
+        `• ปี 3 → ปี 4 : ${c3} คน`,
+        `• ปี 4 → ศิษย์เก่า : ${c4} คน`,
+        `• ศิษย์เก่า (คงเดิม) : ${cAlum} คน`,
+        `• รายชื่อพี่ทุกคนในทำเนียบจะยังอยู่ครบไม่ถูกลบ!`,
+        `• รายชื่อน้องปี 1 เดิม (${studentsData.length} คน) จะถูกล้างเพื่อรอรับน้องใหม่ปี ${nextAc}`,
+        `(แนะนำให้ทำสำเนา Google Sheets เก็บประวัติสายรหัสปี ${curAc} ไว้ก่อนกดนะครับ)`
+      ].join("\n");
+      if (!confirm(msg)) return;
+
+      const prevSeniors = JSON.parse(JSON.stringify(seniorsData));
+      const prevStudents = JSON.parse(JSON.stringify(studentsData));
+      const prevAc = publicConfig.academicYear;
+
+      const now = Date.now();
+      seniorsData = seniorsData.map(s => ({ ...s, year: promoteYearLabelLocal(s.year), updatedAt: now }));
       studentsData = [];
-      selectedMySeniorUid = "";
+      publicConfig.academicYear = nextAc;
       selectedMyStudentId = "";
       saveLocal(); refreshUI();
-      const res = await sheetPost("clearYearData", { clearSeniors: true, clearStudents: true });
-      if (res && res.ok) showToast("🧹 ล้างรายชื่อทั้งหมดเรียบร้อย พร้อมเริ่มปีการศึกษาใหม่!");
-      else showToast(`⚠️ ${(res && res.error) || "ล้างข้อมูลใน Google Sheets ไม่สำเร็จ"}`);
+
+      const res = await sheetPost("promoteAcademicYear", { clearStudents: true, nextAcademicYear: nextAc });
+      if (res && res.ok) {
+        if (!res.offline) applyServerPayload(res, true);
+        showToast(`🎓 เลื่อนชั้นปีขึ้นปีการศึกษา ${nextAc} เรียบร้อย! เก็บพี่ครบ ${seniorsData.length} คน 🎉`);
+      } else {
+        seniorsData = prevSeniors;
+        studentsData = prevStudents;
+        publicConfig.academicYear = prevAc;
+        saveLocal(); refreshUI();
+        showToast(`⚠️ ${(res && res.error) || "เลื่อนชั้นปีใน Google Sheets ไม่สำเร็จ"}`);
+      }
+    };
+    document.getElementById("clearYearBtn").onclick = async () => {
+      if (!isStaff()) return showToast("สงวนสิทธิ์เฉพาะสตาฟเท่านั้น");
+      if (!confirm("⚠️ ยืนยันการล้างเฉพาะรายชื่อน้องปี 1 ทั้งหมดใช่ไหม?\n(รายชื่อพี่ในทำเนียบจะยังคงอยู่ครบทั้งหมดไม่ถูกลบ!)")) return;
+      const prevStudents = JSON.parse(JSON.stringify(studentsData));
+      studentsData = [];
+      selectedMyStudentId = "";
+      saveLocal(); refreshUI();
+      const res = await sheetPost("clearYearData", { clearSeniors: false, clearStudents: true });
+      if (res && res.ok) showToast("🧹 ล้างรายชื่อน้องปี 1 เรียบร้อย (ทำเนียบพี่อยู่ครบทั้งหมด)!");
+      else {
+        studentsData = prevStudents; saveLocal(); refreshUI();
+        showToast(`⚠️ ${(res && res.error) || "ล้างข้อมูลใน Google Sheets ไม่สำเร็จ"}`);
+      }
     };
     document.getElementById("resetDefaultBtn").onclick = async () => {
       if (!isStaff()) return showToast("สงวนสิทธิ์เฉพาะสตาฟเท่านั้น");
