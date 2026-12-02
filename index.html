@@ -2500,6 +2500,430 @@
       .mascot-wardrobe { width: 266px; }
       .sm-bubble { font-size: 0.74rem; max-width: 195px; }
     }
+
+    /* ================= NEW LUXURY EVENT FEATURES: COUNTDOWN, REVEAL, STORY, QR ================= */
+    .countdown-banner {
+      width: 100%;
+      max-width: 540px;
+      margin-bottom: 18px;
+      padding: 14px 18px;
+      border-radius: 20px;
+      background: linear-gradient(145deg, rgba(35, 13, 72, 0.92) 0%, rgba(20, 7, 44, 0.96) 100%);
+      border: 1px solid rgba(251, 146, 60, 0.45);
+      box-shadow: 0 14px 36px rgba(6, 2, 18, 0.5), 0 0 24px rgba(249, 115, 22, 0.16);
+      text-align: center;
+    }
+    .countdown-banner.is-live {
+      background: linear-gradient(135deg, rgba(109, 40, 217, 0.92), rgba(234, 88, 12, 0.85));
+      border-color: rgba(255, 255, 255, 0.75);
+      box-shadow: 0 16px 38px rgba(234, 88, 12, 0.34);
+    }
+    .cd-title {
+      font-family: 'Prompt', sans-serif;
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      color: var(--orange-200);
+      margin-bottom: 8px;
+    }
+    .cd-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(56px, 1fr));
+      gap: 8px;
+      max-width: 340px;
+      margin: 0 auto;
+    }
+    .cd-box {
+      padding: 8px 6px;
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(254, 215, 170, 0.24);
+    }
+    .cd-num {
+      font-family: 'Prompt', sans-serif;
+      font-size: 1.38rem;
+      font-weight: 800;
+      line-height: 1.1;
+      color: #ffffff;
+    }
+    .cd-lbl {
+      font-size: 0.68rem;
+      color: var(--violet-200);
+      margin-top: 2px;
+    }
+
+    .reveal-card {
+      position: relative;
+      border-radius: 24px;
+      padding: 24px 22px;
+      margin-bottom: 22px;
+      background: radial-gradient(circle at 85% 15%, rgba(249, 115, 22, 0.28), transparent 55%), linear-gradient(155deg, rgba(59, 13, 112, 0.96) 0%, rgba(22, 7, 46, 0.98) 100%);
+      border: 1.5px solid rgba(251, 146, 60, 0.72);
+      box-shadow: 0 22px 48px rgba(6, 2, 18, 0.62), 0 0 36px rgba(249, 115, 22, 0.22);
+      text-align: center;
+      overflow: hidden;
+    }
+    .reveal-kicker {
+      font-family: 'Cinzel', serif;
+      font-size: 0.72rem;
+      letter-spacing: 0.24em;
+      color: var(--orange-200);
+      margin-bottom: 6px;
+    }
+    .reveal-heading {
+      font-family: 'Prompt', sans-serif;
+      font-size: clamp(1.3rem, 3.6vw, 1.75rem);
+      font-weight: 800;
+      color: #ffffff;
+      margin-bottom: 16px;
+    }
+    .reveal-seniors-list {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 16px;
+    }
+    .reveal-senior-item {
+      flex: 1 1 250px;
+      max-width: 360px;
+      padding: 18px 16px;
+      border-radius: 18px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(254, 215, 170, 0.36);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+    .reveal-photo-wrap {
+      width: fit-content;
+      max-width: 100%;
+      padding: 3px;
+      border-radius: 16px;
+      background: linear-gradient(145deg, #ffffff 0%, #fb923c 48%, #8b5cf6 100%);
+      box-shadow: 0 12px 28px rgba(4, 1, 14, 0.55);
+    }
+    .reveal-photo-wrap img {
+      display: block;
+      max-width: 100%;
+      max-height: 260px;
+      width: auto;
+      height: auto;
+      border-radius: 13px;
+      object-fit: contain;
+      background: #14062b;
+    }
+
+    .btn-story {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 11px 20px;
+      border-radius: 12px;
+      border: 1px solid rgba(254, 215, 170, 0.65);
+      background: linear-gradient(135deg, var(--violet-700) 0%, var(--orange-600) 100%);
+      color: #ffffff;
+      font-family: 'Prompt', sans-serif;
+      font-weight: 600;
+      font-size: 0.9rem;
+      cursor: pointer;
+      box-shadow: 0 10px 24px rgba(234, 88, 12, 0.28);
+      transition: transform 0.2s ease, filter 0.2s ease;
+    }
+    .btn-story:hover { transform: translateY(-1.5px); filter: brightness(1.08); }
+
+    .missing-hints-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 0 0 12px;
+      padding: 10px 13px;
+      border-radius: 12px;
+      font-size: 0.81rem;
+      background: #fffbeb;
+      border: 1px solid #fcd34d;
+      color: #92400e;
+    }
+    .missing-hints-bar.all-done {
+      background: #ecfdf5;
+      border-color: #6ee7b7;
+      color: #065f46;
+    }
+
+    .qr-panel {
+      position: relative;
+      width: 100%;
+      max-width: 440px;
+      border-radius: 26px;
+      background: linear-gradient(168deg, #210d42 0%, #100524 100%);
+      color: #ffffff;
+      padding: 30px 24px 24px;
+      text-align: center;
+      border: 1.5px solid rgba(251, 146, 60, 0.55);
+      box-shadow: 0 28px 64px rgba(4, 1, 14, 0.85), 0 0 36px rgba(249, 115, 22, 0.22);
+    }
+    .qr-frame {
+      width: min(280px, 72vw);
+      height: min(280px, 72vw);
+      margin: 14px auto;
+      padding: 12px;
+      border-radius: 20px;
+      background: #ffffff;
+      border: 3px solid var(--orange-400);
+      box-shadow: 0 14px 32px rgba(4, 1, 14, 0.5);
+      display: grid;
+      place-items: center;
+    }
+    .qr-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+    .qr-url-chip {
+      display: inline-block;
+      max-width: 100%;
+      overflow-wrap: anywhere;
+      padding: 6px 12px;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(254, 215, 170, 0.25);
+      font-size: 0.78rem;
+      color: var(--orange-200);
+      margin-bottom: 14px;
+    }
+
+    /* ================= ANNOUNCEMENT BANNER, FRESHMAN INTERACTION, HALL OF FAME ================= */
+    .announce-banner {
+      width: 100%;
+      max-width: 540px;
+      margin-bottom: 14px;
+      padding: 12px 16px;
+      border-radius: 16px;
+      background: linear-gradient(135deg, rgba(234, 88, 12, 0.28), rgba(109, 40, 217, 0.42));
+      border: 1px solid rgba(251, 146, 60, 0.55);
+      box-shadow: 0 10px 26px rgba(6, 2, 18, 0.42);
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      text-align: left;
+      font-size: 0.88rem;
+      color: #ffffff;
+      line-height: 1.55;
+    }
+    .announce-ico {
+      font-size: 1.15rem;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    .nong-interact-card {
+      border-radius: 22px;
+      padding: 20px 22px;
+      margin-bottom: 22px;
+      background: linear-gradient(155deg, rgba(36, 13, 74, 0.92) 0%, rgba(19, 7, 42, 0.96) 100%);
+      border: 1px solid rgba(254, 215, 170, 0.34);
+      box-shadow: 0 16px 36px rgba(6, 2, 18, 0.48);
+    }
+    .nong-interact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+    }
+    .interact-subbox {
+      padding: 15px 16px;
+      border-radius: 16px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(221, 214, 254, 0.16);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .interact-subbox h4 {
+      font-family: 'Prompt', sans-serif;
+      font-size: 0.95rem;
+      color: var(--orange-200);
+      font-weight: 700;
+    }
+    .interact-input, .interact-select {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 11px;
+      border: 1px solid rgba(254, 215, 170, 0.34);
+      background: rgba(14, 5, 31, 0.78);
+      color: #ffffff;
+      font-family: inherit;
+      font-size: 0.88rem;
+      outline: none;
+    }
+    .interact-input:focus, .interact-select:focus {
+      border-color: var(--orange-400);
+      background: rgba(20, 7, 44, 0.96);
+    }
+    .interact-select option { background: #1a0838; color: #ffffff; }
+    .guess-result-box {
+      padding: 11px 13px;
+      border-radius: 12px;
+      font-family: 'Prompt', sans-serif;
+      font-size: 0.88rem;
+      font-weight: 600;
+      line-height: 1.5;
+    }
+    .guess-result-box.win {
+      background: rgba(16, 185, 129, 0.22);
+      border: 1px solid rgba(52, 211, 153, 0.65);
+      color: #a7f3d0;
+    }
+    .guess-result-box.miss {
+      background: rgba(251, 146, 60, 0.18);
+      border: 1px solid rgba(251, 146, 60, 0.55);
+      color: var(--orange-200);
+    }
+    .nong-feedback-box {
+      display: none;
+      margin: 0 0 14px;
+      padding: 0;
+      background: transparent;
+      border: none;
+    }
+    .nfb-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 10px;
+    }
+    .nfb-card {
+      position: relative;
+      padding: 13px 15px;
+      border-radius: 15px;
+      background: linear-gradient(155deg, #ffffff 0%, #faf6ff 100%);
+      border: 1.5px solid var(--violet-200);
+      box-shadow: 0 6px 18px rgba(59, 13, 112, 0.06);
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      overflow: hidden;
+    }
+    .nfb-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0; height: 3px;
+      background: linear-gradient(90deg, var(--violet-600), var(--orange-500));
+    }
+    .nfb-card.is-hit {
+      border-color: #86efac;
+      background: linear-gradient(155deg, #f0fdf4 0%, #ffffff 100%);
+    }
+    .nfb-card.is-hit::before {
+      background: linear-gradient(90deg, #16a34a, #34d399);
+    }
+    .nfb-card.is-miss {
+      border-color: #fdba74;
+      background: linear-gradient(155deg, #fff7ed 0%, #ffffff 100%);
+    }
+    .nfb-card.is-miss::before {
+      background: linear-gradient(90deg, #ea580c, #fb923c);
+    }
+    .nfb-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-family: 'Prompt', sans-serif;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--violet-800);
+    }
+    .nfb-person {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .nfb-av {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      padding: 2px;
+      background: linear-gradient(135deg, var(--violet-600), var(--orange-500));
+      flex-shrink: 0;
+      overflow: hidden;
+    }
+    .nfb-av img, .nfb-av .nu-logo {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      object-fit: cover;
+      background: #ffffff;
+      display: block;
+    }
+    .nfb-name {
+      font-family: 'Prompt', sans-serif;
+      font-size: 0.96rem;
+      font-weight: 700;
+      color: var(--violet-900);
+      line-height: 1.2;
+    }
+    .nfb-ig {
+      font-size: 0.74rem;
+      color: var(--ink-muted);
+    }
+    .nfb-quote {
+      padding: 9px 12px;
+      border-radius: 11px;
+      background: var(--violet-50);
+      border-left: 3px solid var(--orange-500);
+      font-size: 0.84rem;
+      color: var(--ink);
+      line-height: 1.55;
+      word-break: break-word;
+    }
+    .nfb-empty {
+      font-size: 0.8rem;
+      color: var(--ink-muted);
+      padding: 6px 2px;
+    }
+    .guess-preview-card {
+      display: none;
+      align-items: center;
+      gap: 11px;
+      padding: 10px 12px;
+      border-radius: 13px;
+      background: linear-gradient(135deg, rgba(109, 40, 217, 0.34), rgba(234, 88, 12, 0.22));
+      border: 1px solid rgba(254, 215, 170, 0.42);
+    }
+    .guess-preview-card.show { display: flex; }
+    .guess-preview-av {
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      padding: 2px;
+      background: linear-gradient(135deg, #ffffff, #fb923c, #8b5cf6);
+      flex-shrink: 0;
+      overflow: hidden;
+    }
+    .guess-preview-av img, .guess-preview-av .nu-logo {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      object-fit: cover;
+      background: #ffffff;
+      display: block;
+    }
+    .guess-hall-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 0 0 12px;
+      padding: 10px 13px;
+      border-radius: 12px;
+      font-size: 0.81rem;
+      background: #f5f3ff;
+      border: 1px solid #c4b5fd;
+      color: var(--violet-900);
+    }
   </style>
 </head>
 <body>
@@ -2522,6 +2946,8 @@
 
       <div class="topbar-actions">
         <span class="sync-badge" id="syncBadge"><span class="sync-dot"></span><span id="syncBadgeText">ในเครื่อง</span></span>
+        <button class="pill-btn" id="soundToggleBtn" type="button" title="เปิดหรือปิดเสียงเอฟเฟกต์เปิดซองและพลิกการ์ด"><span id="soundIcon">🔊</span> <span class="lbl" id="soundLbl">เสียง</span></button>
+        <button class="pill-btn" id="openQrBtn" type="button" title="เปิด QR Code สำหรับฉายขึ้นจอหรือแชร์ให้น้องสแกน">📱 <span class="lbl">QR แชร์</span></button>
         <a class="pill-btn" href="https://www.socsci.nu.ac.th/polsci-staff/" target="_blank" rel="noopener noreferrer" title="ทำเนียบคณาจารย์และบุคลากร ภาควิชารัฐศาสตร์และรัฐประศาสนศาสตร์ ม.นเรศวร">🎓 <span class="lbl">คณาจารย์ ↗</span></a>
         <button class="pill-btn highlight" id="openDirBtn" type="button">👥 <span class="lbl">รายชื่อพี่ & IG</span></button>
         <button class="pill-btn" id="openStaffBtn" type="button"><span id="lockIcon">🔐</span> <span class="lbl" id="lockLbl">สำหรับพี่รหัส</span></button>
@@ -2539,6 +2965,13 @@
         <p class="hero-sub">
           ยินดีต้อนรับนิสิตใหม่รัฐศาสตร์ มหาวิทยาลัยนเรศวร กรอกรหัสนิสิต 8 หลัก เพื่อเปิดผนึกจดหมายตราครั่งแดงประทับสิงห์ม่วงและดูคำใบ้พี่รหัส
         </p>
+
+        <div class="announce-banner" id="announcementBanner" style="display:none;">
+          <span class="announce-ico">📢</span>
+          <div id="announcementText"></div>
+        </div>
+
+        <div class="countdown-banner" id="countdownBanner" style="display:none;"></div>
 
         <div class="search-card" id="searchCard">
           <div class="input-head">
@@ -2857,6 +3290,30 @@
             <p class="secret-body" id="secretNoteBody"></p>
           </div>
 
+          <div class="reveal-card" id="revealCard" style="display:none;"></div>
+
+          <div class="nong-interact-card" id="nongInteractCard">
+            <div class="nong-interact-grid">
+              <div class="interact-subbox" id="nongGuessSection">
+                <h4>🎯 ทายชื่อพี่รหัส (ปักหมุดเดาไว้ลุ้นวันเฉลย!)</h4>
+                <div id="guessStatusText" style="font-size:0.8rem;color:var(--violet-200);">เลือกชื่อรุ่นพี่ที่คิดว่าเป็นพี่รหัสของคุณ (เปลี่ยนคำตอบได้ตลอดก่อนวันเฉลย)</div>
+                <div id="guessControlsWrap" style="display:flex;flex-direction:column;gap:8px;">
+                  <select id="nongGuessSelect" class="interact-select"></select>
+                  <div id="guessPreviewCard" class="guess-preview-card"></div>
+                  <button type="button" class="btn-primary" id="saveGuessBtn" style="padding:10px 14px;font-size:0.86rem;">🎯 ปักหมุดทายพี่คนนี้</button>
+                </div>
+                <div id="guessResultBanner" class="guess-result-box" style="display:none;"></div>
+              </div>
+
+              <div class="interact-subbox">
+                <h4>💌 ฝากข้อความถึงพี่รหัส</h4>
+                <div style="font-size:0.8rem;color:var(--violet-200);">พิมพ์ข้อความสั้น ๆ แซวหรือทักทาย พี่รหัสของคุณจะเห็นข้อความนี้ในระบบทันที!</div>
+                <textarea id="nongNoteInput" class="interact-input" rows="3" maxlength="300" placeholder="เช่น หนูเดาออกแล้วนะว่าพี่คือใคร เตรียมเลี้ยงชาบูเลยค้าบ!"></textarea>
+                <button type="button" class="btn-white" id="saveNongNoteBtn" style="width:100%;justify-content:center;padding:10px 14px;font-size:0.86rem;">💌 ส่งข้อความถึงพี่รหัส</button>
+              </div>
+            </div>
+          </div>
+
           <div class="info-grid">
             <div class="dark-panel">
               <div>
@@ -2874,6 +3331,7 @@
           </div>
 
           <div class="action-row">
+            <button type="button" class="btn-story" id="saveStoryBtn">📸 เซฟรูปลง IG Story</button>
             <button type="button" class="btn-white" id="copyHintsBtn">📋 คัดลอกคำใบ้เก็บไว้</button>
             <button type="button" class="btn-ghost" id="searchAnotherBtn">← ค้นหารหัสนิสิตอื่น</button>
           </div>
@@ -2938,6 +3396,24 @@
         <span style="opacity:0.7;">↗</span>
       </a>
       <button type="button" class="profile-copy-btn" id="profCopyIgBtn">📋 คัดลอกชื่อไอจีเก็บไว้</button>
+    </div>
+  </div>
+
+  <!-- ================= QR CODE & SHARE MODAL (ORIENTATION BIG-SCREEN READY) ================= -->
+  <div class="modal-backdrop" id="qrModal" role="dialog" aria-modal="true" aria-labelledby="qrTitle">
+    <div class="qr-panel">
+      <button type="button" class="profile-close" id="closeQrBtn" aria-label="ปิด">✕</button>
+      <div class="profile-kicker">✦ SINGHA MUANG • NARESUAN UNIVERSITY ✦</div>
+      <h3 id="qrTitle" style="font-family:'Prompt',sans-serif;font-size:1.45rem;font-weight:700;color:#ffffff;margin-bottom:4px;">สแกนเข้าเว็บตามหาพี่รหัส</h3>
+      <p style="font-size:0.84rem;color:var(--violet-200);">เปิดกล้องมือถือสแกนเพื่อกรอกรหัสนิสิต 8 หลักและเปิดสาส์นลับ</p>
+      <div class="qr-frame">
+        <img id="qrImg" alt="QR Code เว็บไซต์ตามหาพี่รหัส สิงห์ม่วง ม.นเรศวร" />
+      </div>
+      <div class="qr-url-chip" id="qrUrlText">https://singmuangnu-bit.github.io/singmuang/</div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:center;">
+        <button type="button" class="btn-white" id="copySiteUrlBtn" style="flex:1;justify-content:center;">📋 คัดลอกลิงก์เว็บ</button>
+        <button type="button" class="btn-story" id="downloadQrBtn" style="flex:1;justify-content:center;">⬇️ บันทึกภาพ QR</button>
+      </div>
     </div>
   </div>
 
@@ -3011,6 +3487,8 @@
         </div>
 
         <div class="my-nong-cards" id="myNongsList"></div>
+
+        <div class="nong-feedback-box" id="myNongFeedbackBox"></div>
 
         <div class="my-hint-box" id="myHintEditor" style="display:none;">
           <div class="my-hint-head">
@@ -3119,6 +3597,8 @@
 
           <div class="pair-stats" id="pairStats"></div>
           <div class="pair-plan-banner" id="pairPlanBanner"></div>
+          <div class="missing-hints-bar" id="missingHintsBar" style="display:none;"></div>
+          <div class="guess-hall-bar" id="guessHallBar" style="display:none;"></div>
 
           <div class="pair-controls-row">
             <select id="pairYearFilter" class="pair-reassign" style="padding:8px 10px;font-size:0.82rem;font-weight:600;" title="เลือกชั้นปีพี่รหัสที่จะนำมาสุ่มรับน้อง">
@@ -3188,6 +3668,39 @@
 
       <!-- TAB 4: PERMANENT GOOGLE SHEETS & HANDOVER SETUP (STAFF ONLY) -->
       <div class="tab-pane" id="tabCloud">
+        <div class="info-card" style="border-color:#fb923c;background:linear-gradient(180deg,#fff7ed 0%,#ffffff 100%);">
+          <h4>🎉 ควบคุมวันเฉลยสายรหัส, นับถอยหลัง & QR ฉายขึ้นจอ</h4>
+          <p style="margin-bottom:10px;">ก่อนวันเฉลยให้คงสถานะ <strong>ซ่อนเฉลย</strong> ไว้ (น้องจะไม่เห็นชื่อพี่รหัส 100%) เมื่อถึงวันเฉลยสายกดปุ่มเปิดด้านล่าง พอน้องกรอกรหัสเปิดซองจะขึ้นการ์ดเฉลยรูปพี่รหัส + ปุ่มทัก IG ทันที!</p>
+          <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;padding:10px 12px;border-radius:12px;background:#ffffff;border:1px solid #fed7aa;margin-bottom:10px;">
+            <div>
+              <div style="font-size:0.78rem;color:var(--ink-muted);">สถานะการเฉลยสายรหัสตอนนี้:</div>
+              <span class="status-pill pending" id="revealStatusBadge">🔒 ซ่อนเฉลยอยู่ (ปลอดภัย 100%)</span>
+            </div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <button type="button" class="btn-primary" id="toggleRevealBtn" style="width:auto;padding:9px 16px;font-size:0.84rem;">🎉 เปิดโหมดเฉลยสายรหัส</button>
+              <button type="button" class="mini-btn" id="portalOpenQrBtn">📱 เปิด QR Code ฉายขึ้นจอ</button>
+            </div>
+          </div>
+          <div class="form-grid" style="margin-bottom:8px;">
+            <div class="field">
+              <label for="revealDatetimeInput">⏳ ตั้งวัน-เวลาเฉลยสาย (แสดงแถบนับถอยหลังหน้าแรก)</label>
+              <input type="datetime-local" id="revealDatetimeInput" />
+            </div>
+          </div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px;">
+            <button type="button" class="mini-btn accent" id="saveCountdownBtn">💾 บันทึกเวลานับถอยหลัง</button>
+            <button type="button" class="mini-btn" id="clearCountdownBtn">ซ่อนแถบนับถอยหลัง</button>
+          </div>
+          <div class="field" style="margin-bottom:8px;">
+            <label for="announcementInput">📢 แถบประกาศด่วนหน้าแรก (เช่น สถานที่นัดหมาย / ธีมแต่งกาย)</label>
+            <input type="text" id="announcementInput" maxlength="320" placeholder="เช่น วันศุกร์ 16.30 น. เจอกันลานคณะสังคมฯ แต่งกายธีมม่วง-ขาว!" />
+          </div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <button type="button" class="mini-btn accent" id="saveAnnouncementBtn">📢 บันทึกประกาศหน้าแรก</button>
+            <button type="button" class="mini-btn" id="clearAnnouncementBtn">ซ่อนประกาศ</button>
+          </div>
+        </div>
+
         <div class="info-card" style="border-color:#c4b5fd;">
           <h4>☁️ เชื่อมฐานข้อมูลถาวรด้วย Google Sheets (ฟรี 100% ไม่หมดอายุ 30 วัน ส่งต่อรุ่นน้องได้)</h4>
           <p>ตั้งค่าแค่ครั้งเดียวด้วย <strong>Gmail กลางของรุ่น/ภาควิชา</strong> ข้อมูลทั้งหมดจะอยู่ใน Google Sheets 3 แท็บ (<code>Seniors</code>, <code>Students</code>, <code>Config</code>) ปีหน้าเปลี่ยนรหัสผ่านในแท็บ <code>Config</code> ได้ทันทีไม่ต้องแก้โค้ด:</p>
@@ -3224,7 +3737,8 @@
           <p style="margin-bottom:10px;">ไฟล์ <code>index.html</code> ที่ดาวน์โหลดจะฝังลิงก์ Google Sheets ไว้ข้างใน เมื่ออัปขึ้น GitHub Pages / Netlify แล้ว เพื่อนและน้องทุกคนจะใช้ฐานข้อมูลเดียวกันทันที</p>
           <div style="display:flex;gap:8px;flex-wrap:wrap;">
             <button type="button" class="btn-primary" id="downloadHtmlBtn" style="width:auto;padding:10px 18px;font-size:0.88rem;">⬇️ ดาวน์โหลดไฟล์ index.html</button>
-            <button type="button" class="mini-btn" id="resetDefaultBtn">↺ ใส่ข้อมูลตัวอย่าง (ทดสอบ)</button>
+            <button type="button" class="mini-btn" id="resetDefaultBtn">↺ เพิ่มข้อมูลตัวอย่าง (ไม่ลบคนจริง)</button>
+            <button type="button" class="mini-btn" id="removeDemoBtn">🧹 ลบเฉพาะข้อมูลตัวอย่างออก</button>
           </div>
         </div>
       </div>
@@ -3782,11 +4296,74 @@
     let studentsData = loadLocal(LS_STUDENTS, sheetUrl ? [] : DEFAULT_STUDENTS).map(st => ({ ...st, hints: Array.isArray(st.hints) ? st.hints : [] }));
     let authRole = sessionStorage.getItem(SS_ROLE) || ""; // "" | "senior" | "staff"
     let authPasscode = sessionStorage.getItem(SS_PASS) || "";
+    const LS_SOUND = "singha_nu_sfx_v1";
     let publicConfig = {
       academicYear: "2569",
+      revealEnabled: false,
+      revealDatetime: "",
+      announcement: "",
       defaultMeetup: "พบกันวันเฉลยสายรหัส ณ คณะสังคมศาสตร์ ม.นเรศวร",
       showDemoChips: false
     };
+    let soundEnabled = (() => {
+      try { const v = localStorage.getItem(LS_SOUND); return v === null ? true : v === "1"; } catch { return true; }
+    })();
+    let sfxCtx = null;
+
+    function updateSoundUI() {
+      const ico = document.getElementById("soundIcon");
+      const lbl = document.getElementById("soundLbl");
+      if (ico) ico.textContent = soundEnabled ? "🔊" : "🔇";
+      if (lbl) lbl.textContent = soundEnabled ? "เสียง" : "ปิดเสียง";
+    }
+
+    function playSfx(type) {
+      if (!soundEnabled) return;
+      try {
+        const AC = window.AudioContext || window.webkitAudioContext;
+        if (!AC) return;
+        if (!sfxCtx) sfxCtx = new AC();
+        if (sfxCtx.state === "suspended") sfxCtx.resume();
+        const ctx = sfxCtx;
+        const now = ctx.currentTime;
+
+        const tone = (freq, start, dur, vol = 0.08, wave = "sine") => {
+          const o = ctx.createOscillator();
+          const g = ctx.createGain();
+          o.type = wave;
+          o.frequency.setValueAtTime(freq, now + start);
+          g.gain.setValueAtTime(0.0001, now + start);
+          g.gain.linearRampToValueAtTime(vol, now + start + 0.018);
+          g.gain.exponentialRampToValueAtTime(0.0006, now + start + dur);
+          o.connect(g);
+          g.connect(ctx.destination);
+          o.start(now + start);
+          o.stop(now + start + dur + 0.02);
+        };
+
+        if (type === "unseal") {
+          tone(220, 0, 0.09, 0.09, "triangle");
+          tone(523.25, 0.06, 0.28, 0.07, "sine");
+          tone(659.25, 0.13, 0.30, 0.07, "sine");
+          tone(783.99, 0.21, 0.36, 0.075, "sine");
+        } else if (type === "unfold") {
+          tone(587.33, 0, 0.32, 0.06, "triangle");
+          tone(880.00, 0.08, 0.38, 0.065, "sine");
+          tone(1046.50, 0.17, 0.48, 0.07, "sine");
+        } else if (type === "flip") {
+          tone(680, 0, 0.09, 0.055, "triangle");
+          tone(987.77, 0.04, 0.18, 0.055, "sine");
+        } else if (type === "unlock") {
+          tone(523.25, 0, 0.24, 0.075, "sine");
+          tone(659.25, 0.09, 0.24, 0.075, "sine");
+          tone(783.99, 0.18, 0.28, 0.08, "sine");
+          tone(1046.50, 0.28, 0.55, 0.085, "triangle");
+        } else if (type === "send") {
+          tone(587.33, 0, 0.14, 0.065, "sine");
+          tone(880.00, 0.09, 0.24, 0.07, "sine");
+        }
+      } catch (e) {}
+    }
     let selectedMySeniorUid = sessionStorage.getItem(SS_MY_SENIOR) || "";
     let selectedMyStudentId = "";
 
@@ -4325,27 +4902,35 @@
 
     function applyServerPayload(data, includePairs) {
       if (!data || typeof data !== "object") return;
+      if (data.config && typeof data.config === "object") {
+        if (data.config.academicYear) publicConfig.academicYear = String(data.config.academicYear).trim();
+        if (typeof data.config.revealEnabled === "boolean") publicConfig.revealEnabled = data.config.revealEnabled;
+        if (data.config.revealDatetime !== undefined) publicConfig.revealDatetime = String(data.config.revealDatetime || "").trim();
+        if (data.config.announcement !== undefined) publicConfig.announcement = String(data.config.announcement || "").trim();
+        if (data.config.defaultMeetup) publicConfig.defaultMeetup = String(data.config.defaultMeetup);
+        if (typeof data.config.showDemoChips === "boolean") publicConfig.showDemoChips = data.config.showDemoChips;
+      }
       if (Array.isArray(data.seniors)) {
         seniorsData = data.seniors.slice().sort((a, b) => (b.updatedAt || 0) - (a.updatedAt || 0));
       }
       if (Array.isArray(data.students)) {
+        const allowPairs = Boolean(includePairs) || Boolean(publicConfig.revealEnabled);
         const prevMap = new Map(studentsData.map(s => [s.id, s]));
         studentsData = data.students.map(st => {
           const prev = prevMap.get(st.id);
           return {
             ...st,
-            seniorUid: includePairs ? (st.seniorUid || "") : (prev ? (prev.seniorUid || "") : ""),
+            seniorUid: allowPairs ? (st.seniorUid || "") : (isAuthed() && prev ? (prev.seniorUid || "") : ""),
             hints: Array.isArray(st.hints) ? st.hints : []
           };
         }).sort((a, b) => (b.updatedAt || 0) - (a.updatedAt || 0));
       }
-      if (data.config && typeof data.config === "object") {
-        if (data.config.academicYear) publicConfig.academicYear = String(data.config.academicYear).trim();
-        if (data.config.defaultMeetup) publicConfig.defaultMeetup = String(data.config.defaultMeetup);
-        if (typeof data.config.showDemoChips === "boolean") publicConfig.showDemoChips = data.config.showDemoChips;
-      }
       saveLocal();
       refreshUI();
+      if (activeStudent) {
+        const updated = studentsData.find(s => s.id === activeStudent.id);
+        if (updated) activeStudent = updated;
+      }
     }
 
     function jsonpGet(url) {
@@ -4496,6 +5081,9 @@
       renderMyNongsTab();
       renderPairingTab();
       renderPromotePreview();
+      renderEventControls();
+      renderAnnouncementBanner();
+      renderCountdownBanner();
     }
 
     function applyRoleUI() {
@@ -4609,6 +5197,7 @@
       // Phase 1: Break crimson wax seal with golden sparkle burst
       wrap.classList.add("phase-unseal");
       spawnBurst(cx, cy, 38);
+      playSfx("unseal");
 
       // Phase 2: Flap swings smoothly upwards
       envelopeTimers.push(setTimeout(() => {
@@ -4630,6 +5219,7 @@
         wrap.classList.add("phase-expand");
         charter.setAttribute("aria-hidden", "false");
         spawnBurst(window.innerWidth / 2, Math.min(window.innerHeight * 0.32, 260), 28);
+        playSfx("unfold");
         window.scrollTo({ top: 0, behavior: "smooth" });
       }, 1260));
     }
@@ -4652,6 +5242,8 @@
             <div style="font-size:0.86rem;color:var(--violet-200);">ระบบจับคู่สายรหัสให้แล้ว กลับมาเปิดซองดูคำใบ้อีกครั้งเร็ว ๆ นี้ได้เลย!</div>
           </div>`;
         updateProgress();
+        renderRevealCard(st);
+        renderNongInteract(st);
         return;
       }
       hints.forEach((h, i) => {
@@ -4684,12 +5276,594 @@
           if (nowFlipped) {
             flippedSet.add(i);
             spawnBurst(ev.clientX, ev.clientY, 16);
-          } else flippedSet.delete(i);
+            if (flippedSet.size === hints.length) playSfx("unlock");
+            else playSfx("flip");
+          } else {
+            flippedSet.delete(i);
+            playSfx("flip");
+          }
           updateProgress();
         };
         grid.appendChild(scene);
       });
       updateProgress();
+      renderRevealCard(st);
+      renderNongInteract(st);
+    }
+
+    /* =========================================================================
+       NEW EVENT FEATURES: REVEAL DAY, COUNTDOWN, MISSING HINTS, IG STORY, QR
+       ========================================================================= */
+    function getPublicSiteUrl() {
+      if (window.location && /^https?:/i.test(window.location.protocol)) {
+        return window.location.href.split("#")[0].split("?")[0];
+      }
+      return "https://singmuangnu-bit.github.io/singmuang/";
+    }
+
+    function renderRevealCard(st) {
+      const box = document.getElementById("revealCard");
+      if (!box) return;
+      if (!publicConfig.revealEnabled || !st) {
+        box.style.display = "none";
+        box.innerHTML = "";
+        return;
+      }
+      const seniors = getValidSeniorUidsOfStudent(st)
+        .map(uid => seniorsData.find(s => s.uid === uid))
+        .filter(Boolean);
+      if (!seniors.length) {
+        box.style.display = "none";
+        box.innerHTML = "";
+        return;
+      }
+      const cardsHtml = seniors.map(s => {
+        const ig = cleanIg(s.ig);
+        const photoHtml = s.photo
+          ? `<div class="reveal-photo-wrap"><img src="${esc(s.photo)}" alt="${esc(s.name)}" /></div>`
+          : `<div class="sen-avatar-ring" style="margin-bottom:0;"><div class="sen-avatar-fallback"><span class="nu-logo" aria-hidden="true"></span></div></div>`;
+        return `
+          <div class="reveal-senior-item">
+            ${photoHtml}
+            <span class="sen-year">${esc(formatSeniorYearBadge(s.year))}</span>
+            <div style="font-family:'Prompt',sans-serif;font-size:1.35rem;font-weight:800;color:#ffffff;">${esc(s.name)}</div>
+            <div style="font-size:0.84rem;color:var(--violet-200);line-height:1.55;">${esc(s.bio || "ยินดีต้อนรับสู่อ้อมกอดสายรหัสสิงห์ม่วง มน.!")}</div>
+            <a class="profile-ig-cta" style="margin-bottom:0;margin-top:4px;" href="https://www.instagram.com/${encodeURIComponent(ig)}/" target="_blank" rel="noopener noreferrer">
+              ${IG_ICON_SVG}<span>ทักพี่รหัส @${esc(ig)}</span><span style="opacity:0.7;">↗</span>
+            </a>
+          </div>`;
+      }).join("");
+
+      box.style.display = "block";
+      box.innerHTML = `
+        <div class="reveal-kicker">✦ GRAND REVEAL • SINGHA MUANG NU ✦</div>
+        <h3 class="reveal-heading">🎉 เฉลยแล้ว! ${seniors.length > 1 ? "พี่รหัสคู่ของน้องคือ..." : "พี่รหัสของน้องคือ..."}</h3>
+        <div class="reveal-seniors-list">${cardsHtml}</div>`;
+      if (typeof spawnBurst === "function") {
+        spawnBurst(window.innerWidth * 0.5, Math.min(window.innerHeight * 0.35, 280), 34);
+      }
+      playSfx("unlock");
+    }
+
+    function renderAnnouncementBanner() {
+      const box = document.getElementById("announcementBanner");
+      const txt = document.getElementById("announcementText");
+      if (!box || !txt) return;
+      const msg = String(publicConfig.announcement || "").trim();
+      if (!msg) {
+        box.style.display = "none";
+        return;
+      }
+      txt.innerHTML = `<strong style="color:var(--orange-200);">ประกาศจากสตาฟ:</strong> ${esc(msg)}`;
+      box.style.display = "flex";
+    }
+
+    function renderGuessPreview(uid) {
+      const box = document.getElementById("guessPreviewCard");
+      if (!box) return;
+      const s = uid ? seniorsData.find(x => x.uid === uid) : null;
+      if (!s) {
+        box.classList.remove("show");
+        box.innerHTML = "";
+        return;
+      }
+      const ig = cleanIg(s.ig);
+      const av = s.photo
+        ? `<img src="${esc(s.photo)}" alt="${esc(s.name)}" />`
+        : `<span class="nu-logo" aria-hidden="true"></span>`;
+      box.innerHTML = `
+        <div class="guess-preview-av">${av}</div>
+        <div style="text-align:left;min-width:0;">
+          <div style="font-family:'Prompt',sans-serif;font-weight:700;font-size:0.95rem;color:#ffffff;">${esc(s.name)}</div>
+          <div style="font-size:0.76rem;color:var(--orange-200);">${esc(formatSeniorYearBadge(s.year))} • @${esc(ig)}</div>
+        </div>`;
+      box.classList.add("show");
+    }
+
+    function renderNongInteract(st) {
+      const sel = document.getElementById("nongGuessSelect");
+      const noteEl = document.getElementById("nongNoteInput");
+      const ctrlWrap = document.getElementById("guessControlsWrap");
+      const resBox = document.getElementById("guessResultBanner");
+      const stTxt = document.getElementById("guessStatusText");
+      if (!st) return;
+
+      if (noteEl) noteEl.value = st.nongNote || "";
+
+      if (sel) {
+        sel.innerHTML = "";
+        const ph = document.createElement("option");
+        ph.value = "";
+        ph.textContent = "— เลือกรุ่นพี่ที่น้องเดาว่าเป็นพี่รหัส —";
+        sel.appendChild(ph);
+        seniorsData.forEach(s => {
+          const opt = document.createElement("option");
+          opt.value = s.uid;
+          opt.textContent = `${s.name} (${s.year} • @${cleanIg(s.ig)})`;
+          sel.appendChild(opt);
+        });
+        sel.value = st.guessSeniorUid || "";
+        renderGuessPreview(sel.value);
+      }
+
+      const guessedName = st.guessSeniorUid ? getSeniorName(st.guessSeniorUid) : "";
+      if (publicConfig.revealEnabled) {
+        if (ctrlWrap) ctrlWrap.style.display = "none";
+        if (resBox) {
+          const realUids = getValidSeniorUidsOfStudent(st);
+          const realNames = getSeniorNamesOfStudent(st);
+          if (st.guessSeniorUid && guessedName) {
+            const isCorrect = realUids.includes(st.guessSeniorUid);
+            resBox.style.display = "block";
+            resBox.className = "guess-result-box " + (isCorrect ? "win" : "miss");
+            resBox.innerHTML = isCorrect
+              ? `🏆 ยินดีด้วย! น้องทายพี่รหัส <strong>ถูกเป๊ะเลย (${esc(guessedName)})</strong>!! 🎉`
+              : `😅 เฉียดไปนิดเดียว! น้องทายไว้ว่า <strong>${esc(guessedName)}</strong> แต่พี่รหัสตัวจริงคือ <strong>${esc(realNames.join(" & ") || "—")}</strong>`;
+            if (stTxt) stTxt.textContent = "ปิดรับคำทายแล้ว (เปิดเฉลยสายรหัสแล้ว)";
+          } else {
+            resBox.style.display = "block";
+            resBox.className = "guess-result-box miss";
+            resBox.textContent = "น้องยังไม่ได้ปักหมุดทายชื่อพี่รหัสไว้ก่อนวันเฉลยครับ";
+            if (stTxt) stTxt.textContent = "ปิดรับคำทายแล้ว";
+          }
+        }
+      } else {
+        if (ctrlWrap) ctrlWrap.style.display = "flex";
+        if (resBox) resBox.style.display = "none";
+        if (stTxt) {
+          stTxt.innerHTML = guessedName
+            ? `✅ ตอนนี้น้องปักหมุดเดาว่า: <strong style="color:var(--orange-200);">${esc(guessedName)}</strong> (เปลี่ยนใจได้ก่อนวันเฉลย)`
+            : "เลือกชื่อรุ่นพี่ที่คิดว่าเป็นพี่รหัสของคุณ (เปลี่ยนคำตอบได้ตลอดก่อนวันเฉลย)";
+        }
+      }
+    }
+
+    function getGuessStatsReport() {
+      const guessed = studentsData.filter(st => st.guessSeniorUid && getSeniorName(st.guessSeniorUid));
+      const winners = guessed.filter(st => getValidSeniorUidsOfStudent(st).includes(st.guessSeniorUid));
+      return { guessed, winners };
+    }
+
+    function renderGuessHallBar() {
+      const bar = document.getElementById("guessHallBar");
+      if (!bar) return;
+      const { guessed, winners } = getGuessStatsReport();
+      if (!guessed.length) {
+        bar.style.display = "none";
+        return;
+      }
+      bar.style.display = "flex";
+      bar.innerHTML = `
+        <span>🏆 <strong>กระดานทายพี่รหัส:</strong> น้องปักหมุดทายแล้ว <strong>${guessed.length} คน</strong> • ทายถูกเป๊ะ <strong style="color:#166534;">${winners.length} คน</strong></span>
+        ${winners.length ? `<button type="button" class="mini-btn accent" id="copyWinnersBtn">🏆 คัดลอกรายชื่อคนทายถูก</button>` : ""}`;
+      const btn = document.getElementById("copyWinnersBtn");
+      if (btn) btn.onclick = copyCorrectGuesses;
+    }
+
+    async function copyCorrectGuesses() {
+      const { guessed, winners } = getGuessStatsReport();
+      if (!winners.length) return showToast("ยังไม่มีน้องที่ทายถูกครับ");
+      const lines = [
+        `🏆 รายชื่อน้องปี 1 ที่ทายพี่รหัสถูกเป๊ะ! (${winners.length} / ${guessed.length} คนที่ร่วมทาย):`,
+        ""
+      ];
+      winners.forEach((st, idx) => {
+        lines.push(`${idx + 1}. ${st.id} ${st.studentName} → ทายถูก: ${getSeniorName(st.guessSeniorUid)} 🎯`);
+      });
+      try {
+        await navigator.clipboard.writeText(lines.join("\n"));
+        showToast(`คัดลอกรายชื่อน้องที่ทายถูก ${winners.length} คนแล้ว 🏆`);
+      } catch {
+        showToast("คัดลอกอัตโนมัติไม่สำเร็จ");
+      }
+    }
+
+    function renderCountdownBanner() {
+      const el = document.getElementById("countdownBanner");
+      if (!el) return;
+      if (publicConfig.revealEnabled) {
+        el.style.display = "block";
+        el.className = "countdown-banner is-live";
+        el.innerHTML = `<div class="cd-title" style="margin-bottom:0;color:#ffffff;font-size:0.95rem;">🎉 เปิดเฉลยสายรหัสแล้ว! กรอกรหัสนิสิต 8 หลักเพื่อดูพี่รหัสของคุณได้เลย ✨</div>`;
+        return;
+      }
+      const raw = String(publicConfig.revealDatetime || "").trim();
+      if (!raw) {
+        el.style.display = "none";
+        return;
+      }
+      const target = new Date(raw);
+      if (isNaN(target.getTime())) {
+        el.style.display = "none";
+        return;
+      }
+      const diff = target.getTime() - Date.now();
+      el.style.display = "block";
+      if (diff <= 0) {
+        el.className = "countdown-banner is-live";
+        el.innerHTML = `<div class="cd-title" style="margin-bottom:0;color:#ffffff;font-size:0.9rem;">✨ ครบกำหนดเวลาเฉลยสายรหัสแล้ว! เตรียมเปิดซองลุ้นพี่รหัสกันเลย 🦁</div>`;
+        return;
+      }
+      const sec = Math.floor(diff / 1000);
+      const d = Math.floor(sec / 86400);
+      const h = Math.floor((sec % 86400) / 3600);
+      const m = Math.floor((sec % 3600) / 60);
+      const s = sec % 60;
+      const pad2 = n => String(n).padStart(2, "0");
+      el.className = "countdown-banner";
+      el.innerHTML = `
+        <div class="cd-title">⏳ นับถอยหลังสู่วันเฉลยสายรหัส สิงห์ม่วง มน.</div>
+        <div class="cd-grid">
+          <div class="cd-box"><div class="cd-num">${d}</div><div class="cd-lbl">วัน</div></div>
+          <div class="cd-box"><div class="cd-num">${pad2(h)}</div><div class="cd-lbl">ชั่วโมง</div></div>
+          <div class="cd-box"><div class="cd-num">${pad2(m)}</div><div class="cd-lbl">นาที</div></div>
+          <div class="cd-box"><div class="cd-num">${pad2(s)}</div><div class="cd-lbl">วินาที</div></div>
+        </div>`;
+    }
+
+    function renderEventControls() {
+      const badge = document.getElementById("revealStatusBadge");
+      const btn = document.getElementById("toggleRevealBtn");
+      const dtInput = document.getElementById("revealDatetimeInput");
+      if (badge) {
+        badge.className = "status-pill " + (publicConfig.revealEnabled ? "ready" : "pending");
+        badge.textContent = publicConfig.revealEnabled
+          ? "🎉 กำลังเปิดเฉลยสายรหัสให้น้องเห็น!"
+          : "🔒 ซ่อนเฉลยอยู่ (ปลอดภัย 100%)";
+      }
+      if (btn) {
+        btn.textContent = publicConfig.revealEnabled
+          ? "🔒 ปิดโหมดเฉลย (กลับไปซ่อน)"
+          : "🎉 เปิดโหมดเฉลยสายรหัส";
+      }
+      const annInput = document.getElementById("announcementInput");
+      if (dtInput && document.activeElement !== dtInput) {
+        dtInput.value = publicConfig.revealDatetime || "";
+      }
+      if (annInput && document.activeElement !== annInput) {
+        annInput.value = publicConfig.announcement || "";
+      }
+    }
+
+    function getMissingHintsReport() {
+      const missingSeniors = [];
+      let totalWaitingStudents = 0;
+      seniorsData.forEach(s => {
+        const nongs = getStudentsBySenior(s.uid);
+        const noHintNongs = nongs.filter(st => !Array.isArray(st.hints) || st.hints.length === 0);
+        if (noHintNongs.length > 0) {
+          missingSeniors.push({ senior: s, nongs: noHintNongs });
+          totalWaitingStudents += noHintNongs.length;
+        }
+      });
+      return { missingSeniors, totalWaitingStudents };
+    }
+
+    function renderMissingHintsBar() {
+      const bar = document.getElementById("missingHintsBar");
+      if (!bar) return;
+      const pairedStudents = studentsData.filter(st => getValidSeniorUidsOfStudent(st).length > 0);
+      if (!pairedStudents.length) {
+        bar.style.display = "none";
+        return;
+      }
+      const { missingSeniors, totalWaitingStudents } = getMissingHintsReport();
+      bar.style.display = "flex";
+      if (!missingSeniors.length) {
+        bar.className = "missing-hints-bar all-done";
+        bar.innerHTML = `<span>✅ <strong>เยี่ยมมาก!</strong> พี่รหัสทุกคนเขียนคำใบ้ให้น้องครบทั้ง ${pairedStudents.length} คนแล้ว</span>`;
+        return;
+      }
+      bar.className = "missing-hints-bar";
+      const previewNames = missingSeniors.slice(0, 4).map(x => esc(x.senior.name)).join(", ") + (missingSeniors.length > 4 ? ` และอีก ${missingSeniors.length - 4} คน` : "");
+      bar.innerHTML = `
+        <span>⏳ <strong>พี่ที่ยังไม่ใส่คำใบ้ ${missingSeniors.length} คน</strong> (รอคำใบ้ ${totalWaitingStudents} คน): ${previewNames}</span>
+        <button type="button" class="mini-btn" id="copyMissingHintsBtn">📋 คัดลอกรายชื่อตามทวงคำใบ้</button>`;
+      const btn = document.getElementById("copyMissingHintsBtn");
+      if (btn) btn.onclick = copyMissingHintsReminder;
+    }
+
+    async function copyMissingHintsReminder() {
+      const { missingSeniors, totalWaitingStudents } = getMissingHintsReport();
+      if (!missingSeniors.length) return showToast("✅ พี่รหัสทุกคนใส่คำใบ้ครบหมดแล้ว!");
+      const lines = [
+        `🔔 แจ้งเตือนพี่รหัสสิงห์ม่วง มน. ที่ยังไม่ได้ใส่คำใบ้ให้น้อง (${missingSeniors.length} คน / รอคำใบ้ ${totalWaitingStudents} คน):`,
+        ""
+      ];
+      missingSeniors.forEach((entry, idx) => {
+        const names = entry.nongs.map(st => st.studentName).join(", ");
+        lines.push(`${idx + 1}. ${entry.senior.name} (@${cleanIg(entry.senior.ig)}) — น้อง: ${names}`);
+      });
+      lines.push("", `👉 เข้าเว็บ ${getPublicSiteUrl()} → กดปุ่ม "สำหรับพี่รหัส" → แท็บ "น้องรหัสของฉัน" เพื่อใส่คำใบ้ได้เลยนะค้าบ! 💜`);
+      try {
+        await navigator.clipboard.writeText(lines.join("\n"));
+        showToast(`คัดลอกรายชื่อพี่ที่ยังไม่ใส่คำใบ้ ${missingSeniors.length} คนแล้ว 📋`);
+      } catch {
+        showToast("คัดลอกอัตโนมัติไม่สำเร็จ");
+      }
+    }
+
+    function wrapCanvasLines(ctx, text, maxWidth, maxLines) {
+      const chars = Array.from(String(text || "").trim());
+      const lines = [];
+      let line = "";
+      for (let i = 0; i < chars.length; i++) {
+        const ch = chars[i];
+        if (ch === "\n") {
+          lines.push(line);
+          line = "";
+          if (lines.length >= maxLines) break;
+          continue;
+        }
+        const test = line + ch;
+        if (ctx.measureText(test).width > maxWidth && line.length > 0) {
+          lines.push(line);
+          line = ch === " " ? "" : ch;
+          if (lines.length >= maxLines) {
+            lines[maxLines - 1] = lines[maxLines - 1].slice(0, -1) + "…";
+            return lines;
+          }
+        } else {
+          line = test;
+        }
+      }
+      if (line && lines.length < maxLines) lines.push(line);
+      return lines;
+    }
+
+    function drawRoundRect(ctx, x, y, w, h, r) {
+      ctx.beginPath();
+      ctx.moveTo(x + r, y);
+      ctx.arcTo(x + w, y, x + w, y + h, r);
+      ctx.arcTo(x + w, y + h, x, y + h, r);
+      ctx.arcTo(x, y + h, x, y, r);
+      ctx.arcTo(x, y, x + w, y, r);
+      ctx.closePath();
+    }
+
+    function loadImgSafe(src) {
+      return new Promise((resolve) => {
+        if (!src) return resolve(null);
+        const im = new Image();
+        im.crossOrigin = "anonymous";
+        im.onload = () => resolve(im);
+        im.onerror = () => resolve(null);
+        im.src = src;
+      });
+    }
+
+    async function saveStoryCard() {
+      if (!activeStudent) return;
+      const st = activeStudent;
+      showToast("กำลังสร้างภาพการ์ด IG Story 9:16... ✨");
+
+      const W = 1080, H = 1920;
+      const c = document.createElement("canvas");
+      c.width = W; c.height = H;
+      const ctx = c.getContext("2d");
+
+      // 1) Luxury Royal Purple + Sunset Orange Cosmos Background
+      const bg = ctx.createLinearGradient(0, 0, W, H);
+      bg.addColorStop(0, "#090315");
+      bg.addColorStop(0.45, "#1b083b");
+      bg.addColorStop(0.82, "#2a0e54");
+      bg.addColorStop(1, "#110424");
+      ctx.fillStyle = bg;
+      ctx.fillRect(0, 0, W, H);
+
+      const glow1 = ctx.createRadialGradient(W * 0.85, H * 0.14, 20, W * 0.85, H * 0.14, 560);
+      glow1.addColorStop(0, "rgba(249,115,22,0.34)");
+      glow1.addColorStop(1, "rgba(249,115,22,0)");
+      ctx.fillStyle = glow1; ctx.fillRect(0, 0, W, H);
+
+      const glow2 = ctx.createRadialGradient(W * 0.16, H * 0.84, 20, W * 0.16, H * 0.84, 600);
+      glow2.addColorStop(0, "rgba(139,92,246,0.36)");
+      glow2.addColorStop(1, "rgba(139,92,246,0)");
+      ctx.fillStyle = glow2; ctx.fillRect(0, 0, W, H);
+
+      // Twinkling stars + Leo constellation silhouette in upper sky
+      for (let i = 0; i < 95; i++) {
+        const sx = (i * 197.3) % W;
+        const sy = (i * 313.7) % H;
+        const sr = (i % 5 === 0) ? 3.2 : 1.7;
+        ctx.fillStyle = i % 3 === 0 ? "rgba(254,215,170,0.65)" : "rgba(255,255,255,0.6)";
+        ctx.beginPath(); ctx.arc(sx, sy, sr, 0, 6.283); ctx.fill();
+      }
+      const leoPts = LEO_TEMPLATE.map(p => ({ x: 90 + p.u * 900, y: 120 + p.v * 330 }));
+      ctx.strokeStyle = "rgba(254,215,170,0.22)";
+      ctx.lineWidth = 2;
+      LEO_EDGES.forEach(([a, b]) => {
+        ctx.beginPath(); ctx.moveTo(leoPts[a].x, leoPts[a].y); ctx.lineTo(leoPts[b].x, leoPts[b].y); ctx.stroke();
+      });
+      leoPts.forEach(p => {
+        ctx.fillStyle = "#ffffff";
+        ctx.beginPath(); ctx.arc(p.x, p.y, 4.5, 0, 6.283); ctx.fill();
+      });
+
+      // Outer & inner luxury border
+      drawRoundRect(ctx, 42, 42, W - 84, H - 84, 44);
+      ctx.strokeStyle = "rgba(251,146,60,0.55)";
+      ctx.lineWidth = 3;
+      ctx.stroke();
+      drawRoundRect(ctx, 60, 60, W - 120, H - 120, 34);
+      ctx.strokeStyle = "rgba(255,255,255,0.18)";
+      ctx.lineWidth = 1.5;
+      ctx.stroke();
+
+      // Official Crest Emblem
+      const cssLogoVal = getComputedStyle(document.documentElement).getPropertyValue("--official-logo");
+      const logoMatch = cssLogoVal.match(/url\(["']?([^"')]+)["']?\)/);
+      const logoImg = logoMatch ? await loadImgSafe(logoMatch[1]) : null;
+      ctx.save();
+      ctx.beginPath(); ctx.arc(W / 2, 195, 78, 0, 6.283); ctx.fillStyle = "#ffffff"; ctx.fill();
+      ctx.lineWidth = 6; ctx.strokeStyle = "#fb923c"; ctx.stroke();
+      if (logoImg) {
+        ctx.clip();
+        ctx.drawImage(logoImg, W / 2 - 72, 195 - 72, 144, 144);
+      }
+      ctx.restore();
+
+      // Header texts
+      ctx.textAlign = "center";
+      ctx.fillStyle = "#fed7aa";
+      ctx.font = "600 24px Cinzel, serif";
+      ctx.fillText("✦ SINGHA MUANG • NARESUAN UNIVERSITY ✦", W / 2, 326);
+
+      const isRevealed = Boolean(publicConfig.revealEnabled);
+      const revealedSeniors = isRevealed
+        ? getValidSeniorUidsOfStudent(st).map(u => seniorsData.find(s => s.uid === u)).filter(Boolean)
+        : [];
+
+      ctx.fillStyle = "#ffffff";
+      ctx.font = "800 58px Prompt, 'IBM Plex Sans Thai', sans-serif";
+      ctx.fillText(revealedSeniors.length ? "🎉 เฉลยสายรหัสสิงห์ม่วง!" : "สาส์นลับตามหาพี่รหัส", W / 2, 404);
+
+      // Recipient pill
+      drawRoundRect(ctx, 180, 440, W - 360, 74, 37);
+      ctx.fillStyle = "rgba(255,255,255,0.12)";
+      ctx.fill();
+      ctx.strokeStyle = "rgba(254,215,170,0.5)";
+      ctx.lineWidth = 2;
+      ctx.stroke();
+      ctx.fillStyle = "#ffffff";
+      ctx.font = "600 32px Prompt, 'IBM Plex Sans Thai', sans-serif";
+      ctx.fillText(`แด่ ${st.studentName} • รหัส ${st.id}`, W / 2, 488);
+
+      let cursorY = 568;
+      ctx.fillStyle = "#fed7aa";
+      ctx.font = "600 30px Prompt, 'IBM Plex Sans Thai', sans-serif";
+      ctx.fillText(`ฉายาพี่รหัส: “${st.codename || "พี่รหัสสิงห์ม่วง"}”`, W / 2, cursorY);
+      cursorY += 42;
+
+      // If Reveal Day Mode is active, showcase revealed Senior(s)
+      if (revealedSeniors.length) {
+        const s = revealedSeniors[0];
+        const ig = cleanIg(s.ig);
+        drawRoundRect(ctx, 108, cursorY, W - 216, 440, 32);
+        ctx.fillStyle = "rgba(255,255,255,0.1)";
+        ctx.fill();
+        ctx.strokeStyle = "#fb923c";
+        ctx.lineWidth = 3;
+        ctx.stroke();
+
+        const senImg = s.photo ? await loadImgSafe(s.photo) : null;
+        if (senImg) {
+          const maxW = 280, maxH = 220;
+          const sc = Math.min(maxW / senImg.width, maxH / senImg.height, 1);
+          const dw = senImg.width * sc, dh = senImg.height * sc;
+          ctx.save();
+          drawRoundRect(ctx, W / 2 - dw / 2, cursorY + 26, dw, dh, 20);
+          ctx.clip();
+          ctx.drawImage(senImg, W / 2 - dw / 2, cursorY + 26, dw, dh);
+          ctx.restore();
+        }
+        ctx.fillStyle = "#ffffff";
+        ctx.font = "800 46px Prompt, 'IBM Plex Sans Thai', sans-serif";
+        const allNames = revealedSeniors.map(x => x.name).join(" & ");
+        ctx.fillText(allNames, W / 2, cursorY + 314);
+        ctx.fillStyle = "#fed7aa";
+        ctx.font = "600 30px Prompt, 'IBM Plex Sans Thai', sans-serif";
+        ctx.fillText(`IG: @${ig} • ${formatSeniorYearBadge(s.year)}`, W / 2, cursorY + 372);
+        cursorY += 480;
+      }
+
+      // Clues List
+      const hints = (Array.isArray(st.hints) ? st.hints : []).slice(0, revealedSeniors.length ? 3 : 5);
+      if (hints.length) {
+        ctx.textAlign = "left";
+        const cardX = 108, cardW = W - 216;
+        for (let i = 0; i < hints.length; i++) {
+          const txt = typeof hints[i] === "string" ? hints[i] : hints[i].text;
+          ctx.font = "500 31px 'IBM Plex Sans Thai', Prompt, sans-serif";
+          const wrapped = wrapCanvasLines(ctx, txt, cardW - 92, 3);
+          const cardH = Math.max(132, 74 + wrapped.length * 42);
+          if (cursorY + cardH > H - 175) break;
+
+          drawRoundRect(ctx, cardX, cursorY, cardW, cardH, 24);
+          ctx.fillStyle = "rgba(255,255,255,0.96)";
+          ctx.fill();
+          // Orange-purple left accent stripe
+          drawRoundRect(ctx, cardX, cursorY, 14, cardH, 7);
+          ctx.fillStyle = i % 2 === 0 ? "#7329d9" : "#f97316";
+          ctx.fill();
+
+          ctx.fillStyle = "#5b1ba6";
+          ctx.font = "700 24px Prompt, sans-serif";
+          ctx.fillText(`คำใบ้ที่ ${i + 1}`, cardX + 42, cursorY + 42);
+
+          ctx.fillStyle = "#1e0b36";
+          ctx.font = "500 31px 'IBM Plex Sans Thai', Prompt, sans-serif";
+          wrapped.forEach((ln, li) => {
+            ctx.fillText(ln, cardX + 42, cursorY + 86 + li * 42);
+          });
+          cursorY += cardH + 22;
+        }
+      } else {
+        ctx.textAlign = "center";
+        ctx.fillStyle = "#ddd6fe";
+        ctx.font = "600 34px Prompt, sans-serif";
+        ctx.fillText("⏳ พี่รหัสกำลังเตรียมคำใบ้ให้อยู่น้า~", W / 2, cursorY + 120);
+      }
+
+      // Footer
+      ctx.textAlign = "center";
+      ctx.fillStyle = "rgba(254,215,170,0.88)";
+      ctx.font = "600 24px Prompt, sans-serif";
+      ctx.fillText("🦁 รัฐศาสตร์และรัฐประศาสนศาสตร์ มหาวิทยาลัยนเรศวร", W / 2, H - 118);
+      ctx.fillStyle = "rgba(255,255,255,0.68)";
+      ctx.font = "500 22px 'IBM Plex Sans Thai', sans-serif";
+      ctx.fillText(getPublicSiteUrl().replace(/^https?:\/\//i, ""), W / 2, H - 80);
+
+      try {
+        const url = c.toDataURL("image/png");
+        const a = document.createElement("a");
+        a.href = url;
+        a.download = `สาส์นลับสิงห์ม่วง-${st.id}.png`;
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        showToast("บันทึกภาพการ์ด IG Story แล้ว 📸 แชร์ลงสตอรี่ได้เลย!");
+      } catch {
+        showToast("⚠️ สร้างภาพไม่สำเร็จ กรุณาลองแคปหน้าจอแทนนะครับ");
+      }
+    }
+
+    const qrModal = document.getElementById("qrModal");
+    function openQrModal() {
+      const url = getPublicSiteUrl();
+      const img = document.getElementById("qrImg");
+      const txt = document.getElementById("qrUrlText");
+      if (txt) txt.textContent = url;
+      if (img) {
+        const primary = `https://quickchart.io/qr?size=420&margin=2&dark=240947&light=ffffff&text=${encodeURIComponent(url)}`;
+        const fallback = `https://api.qrserver.com/v1/create-qr-code/?size=420x420&margin=12&color=240947&bgcolor=ffffff&data=${encodeURIComponent(url)}`;
+        img.onerror = () => {
+          img.onerror = null;
+          img.src = fallback;
+        };
+        img.src = primary;
+      }
+      if (qrModal) qrModal.classList.add("open");
     }
 
     function updateProgress() {
@@ -5041,8 +6215,10 @@
        ========================================================================= */
     function loadMyHintEditor(st) {
       const editor = document.getElementById("myHintEditor");
+      const fbBox = document.getElementById("myNongFeedbackBox");
       if (!st) {
         editor.style.display = "none";
+        if (fbBox) { fbBox.style.display = "none"; fbBox.innerHTML = ""; }
         selectedMyStudentId = "";
         return;
       }
@@ -5069,6 +6245,54 @@
           coNotice.style.display = "none";
           coNotice.textContent = "";
         }
+      }
+      if (fbBox) {
+        const guessedSen = st.guessSeniorUid ? seniorsData.find(s => s.uid === st.guessSeniorUid) : null;
+        const hit = guessedSen ? getValidSeniorUidsOfStudent(st).includes(guessedSen.uid) : false;
+        let guessCardHtml;
+        if (guessedSen) {
+          const gIg = cleanIg(guessedSen.ig);
+          const gAv = guessedSen.photo
+            ? `<img src="${esc(guessedSen.photo)}" alt="${esc(guessedSen.name)}" />`
+            : `<span class="nu-logo" aria-hidden="true"></span>`;
+          guessCardHtml = `
+            <div class="nfb-card ${hit ? "is-hit" : "is-miss"}">
+              <div class="nfb-head">
+                <span>🎯 การทายพี่รหัสของ ${esc(st.studentName)}</span>
+                <span class="status-pill ${hit ? "ready" : "pending"}">${hit ? "✅ ทายถูก!" : "❌ ยังไม่ถูก"}</span>
+              </div>
+              <div class="nfb-person">
+                <div class="nfb-av">${gAv}</div>
+                <div>
+                  <div class="nfb-name">${esc(guessedSen.name)}</div>
+                  <div class="nfb-ig">${esc(guessedSen.year)} • @${esc(gIg)}</div>
+                </div>
+              </div>
+            </div>`;
+        } else {
+          guessCardHtml = `
+            <div class="nfb-card">
+              <div class="nfb-head">
+                <span>🎯 การทายพี่รหัสของ ${esc(st.studentName)}</span>
+                <span class="status-pill unassigned">⏳ รอน้องทาย</span>
+              </div>
+              <div class="nfb-empty">น้องยังไม่ได้เลือกทายชื่อพี่รหัส</div>
+            </div>`;
+        }
+
+        const noteCardHtml = `
+          <div class="nfb-card">
+            <div class="nfb-head">
+              <span>💌 ข้อความจากน้องถึงพี่</span>
+              <span class="status-pill ${st.nongNote ? "shared" : "unassigned"}">${st.nongNote ? "มีข้อความใหม่" : "ยังไม่มี"}</span>
+            </div>
+            ${st.nongNote
+              ? `<div class="nfb-quote">“${esc(st.nongNote)}”</div>`
+              : `<div class="nfb-empty">น้องยังไม่ได้ฝากข้อความถึงพี่รหัส</div>`}
+          </div>`;
+
+        fbBox.style.display = "block";
+        fbBox.innerHTML = `<div class="nfb-grid">${guessCardHtml}${noteCardHtml}</div>`;
       }
       const applyWrap = document.getElementById("myApplyAllWrap");
       const applyChk = document.getElementById("myApplyAllCheck");
@@ -5113,6 +6337,11 @@
           .filter(u => u !== selectedMySeniorUid)
           .map(u => getSeniorName(u))
           .filter(Boolean);
+        const gName = st.guessSeniorUid ? getSeniorName(st.guessSeniorUid) : "";
+        const gHit = gName ? getValidSeniorUidsOfStudent(st).includes(st.guessSeniorUid) : false;
+        const guessLine = gName
+          ? `<div class="my-nong-sub" style="margin-top:5px;">🎯 ทาย: <strong>${esc(gName)}</strong> <span class="status-pill ${gHit ? "ready" : "pending"}" style="font-size:0.68rem;">${gHit ? "✅ ถูก!" : "❌ ไม่ถูก"}</span></div>`
+          : `<div class="my-nong-sub" style="margin-top:5px;">🎯 ยังไม่ได้เลือกทายพี่รหัส</div>`;
         const card = document.createElement("button");
         card.type = "button";
         card.className = "my-nong-card" + (st.id === selectedMyStudentId ? " active" : "");
@@ -5121,8 +6350,9 @@
             <span class="id-tag">น้องคนที่ ${idx + 1} • ${esc(st.id)}</span>
             <span class="status-pill ${hints.length ? "ready" : "pending"}">${hints.length ? `✅ คำใบ้ ${hints.length} ข้อ` : "⏳ รอพี่ใส่คำใบ้"}</span>
           </div>
-          <div class="my-nong-name">${esc(st.studentName)}</div>
-          <div class="my-nong-sub">${coNames.length ? `👥 พี่รหัสคู่ร่วมกับ ${esc(coNames.join(", "))}` : (st.codename ? `ฉายาพี่: “${esc(st.codename)}”` : "แตะเพื่อเขียนคำใบ้ให้น้องคนนี้")}</div>`;
+          <div class="my-nong-name">${esc(st.studentName)} ${st.nongNote ? '<span class="status-pill shared" style="font-size:0.68rem;vertical-align:middle;">💌 มีข้อความ</span>' : ""}</div>
+          <div class="my-nong-sub">${coNames.length ? `👥 พี่รหัสคู่ร่วมกับ ${esc(coNames.join(", "))}` : (st.codename ? `ฉายาพี่: “${esc(st.codename)}”` : "แตะเพื่อเขียนคำใบ้ให้น้องคนนี้")}</div>
+          ${guessLine}`;
         card.onclick = () => {
           selectedMyStudentId = st.id;
           listEl.querySelectorAll(".my-nong-card").forEach(c => c.classList.remove("active"));
@@ -5284,6 +6514,8 @@
         planEl.className = "pair-plan-banner" + (plan.tone ? " " + plan.tone : "");
         planEl.innerHTML = plan.summary;
       }
+      renderMissingHintsBar();
+      renderGuessHallBar();
 
       listEl.innerHTML = "";
 
@@ -5856,6 +7088,160 @@
       try { await navigator.clipboard.writeText(lines.join("\n")); showToast("คัดลอกคำใบ้แล้ว 📋"); }
       catch { showToast("คัดลอกอัตโนมัติไม่สำเร็จ"); }
     };
+    document.getElementById("soundToggleBtn").onclick = () => {
+      soundEnabled = !soundEnabled;
+      try { localStorage.setItem(LS_SOUND, soundEnabled ? "1" : "0"); } catch {}
+      updateSoundUI();
+      if (soundEnabled) playSfx("send");
+      showToast(soundEnabled ? "เปิดเสียงเอฟเฟกต์แล้ว 🔊" : "ปิดเสียงเอฟเฟกต์แล้ว 🔇");
+    };
+
+    document.getElementById("nongGuessSelect").onchange = (e) => {
+      renderGuessPreview(e.target.value);
+    };
+    document.getElementById("saveGuessBtn").onclick = async () => {
+      if (!activeStudent) return;
+      if (publicConfig.revealEnabled) return showToast("เปิดเฉลยสายรหัสแล้ว เปลี่ยนคำทายไม่ได้ครับ");
+      const val = document.getElementById("nongGuessSelect").value;
+      if (!val) return showToast("กรุณาเลือกชื่อพี่รหัสที่น้องต้องการทายก่อนครับ");
+      const prev = activeStudent.guessSeniorUid || "";
+      activeStudent.guessSeniorUid = val;
+      activeStudent.updatedAt = Date.now();
+      saveLocal();
+      renderNongInteract(activeStudent);
+      playSfx("send");
+      if (sheetUrl) {
+        const res = await sheetPost("studentInteract", { id: activeStudent.id, guessSeniorUid: val }, "", "");
+        if (!res || !res.ok) {
+          activeStudent.guessSeniorUid = prev;
+          saveLocal();
+          renderNongInteract(activeStudent);
+          return showToast(`⚠️ ${(res && res.error) || "บันทึกคำทายไม่สำเร็จ"}`);
+        }
+      }
+      showToast(`🎯 ปักหมุดทาย "${getSeniorName(val)}" เรียบร้อย! รอลุ้นวันเฉลยได้เลย`);
+    };
+
+    document.getElementById("saveNongNoteBtn").onclick = async () => {
+      if (!activeStudent) return;
+      const note = (document.getElementById("nongNoteInput").value || "").trim().slice(0, 300);
+      const prev = activeStudent.nongNote || "";
+      activeStudent.nongNote = note;
+      activeStudent.updatedAt = Date.now();
+      saveLocal();
+      playSfx("send");
+      if (sheetUrl) {
+        const res = await sheetPost("studentInteract", { id: activeStudent.id, nongNote: note }, "", "");
+        if (!res || !res.ok) {
+          activeStudent.nongNote = prev;
+          saveLocal();
+          return showToast(`⚠️ ${(res && res.error) || "ส่งข้อความไม่สำเร็จ"}`);
+        }
+      }
+      showToast(note ? "💌 ส่งข้อความถึงพี่รหัสเรียบร้อยแล้ว!" : "ลบข้อความที่ฝากไว้แล้ว");
+    };
+
+    document.getElementById("saveAnnouncementBtn").onclick = async () => {
+      if (!isStaff()) return showToast("สงวนสิทธิ์เฉพาะสตาฟเท่านั้น");
+      const msg = (document.getElementById("announcementInput").value || "").trim().slice(0, 320);
+      const prev = publicConfig.announcement;
+      publicConfig.announcement = msg;
+      renderAnnouncementBanner();
+      const res = await sheetPost("updateConfig", { announcement: msg });
+      if (res && res.ok) showToast(msg ? "📢 อัปเดตประกาศด่วนหน้าแรกแล้ว!" : "ซ่อนประกาศหน้าแรกแล้ว");
+      else {
+        publicConfig.announcement = prev;
+        renderAnnouncementBanner();
+        showToast(`⚠️ ${(res && res.error) || "บันทึกประกาศไม่สำเร็จ"}`);
+      }
+    };
+
+    document.getElementById("clearAnnouncementBtn").onclick = async () => {
+      if (!isStaff()) return showToast("สงวนสิทธิ์เฉพาะสตาฟเท่านั้น");
+      const prev = publicConfig.announcement;
+      publicConfig.announcement = "";
+      document.getElementById("announcementInput").value = "";
+      renderAnnouncementBanner();
+      const res = await sheetPost("updateConfig", { announcement: "" });
+      if (res && res.ok) showToast("ซ่อนประกาศหน้าแรกแล้ว");
+      else {
+        publicConfig.announcement = prev;
+        renderAnnouncementBanner();
+        showToast(`⚠️ ${(res && res.error) || "ซ่อนประกาศไม่สำเร็จ"}`);
+      }
+    };
+
+    document.getElementById("saveStoryBtn").onclick = saveStoryCard;
+
+    // QR Code Modal events
+    document.getElementById("openQrBtn").onclick = openQrModal;
+    document.getElementById("portalOpenQrBtn").onclick = () => { staffModal.classList.remove("open"); openQrModal(); };
+    document.getElementById("closeQrBtn").onclick = () => qrModal.classList.remove("open");
+    qrModal.onclick = (e) => { if (e.target === qrModal) qrModal.classList.remove("open"); };
+    document.getElementById("copySiteUrlBtn").onclick = async () => {
+      const url = getPublicSiteUrl();
+      try { await navigator.clipboard.writeText(url); showToast("คัดลอกลิงก์เว็บแล้ว 📋"); }
+      catch { showToast(url); }
+    };
+    document.getElementById("downloadQrBtn").onclick = () => {
+      const img = document.getElementById("qrImg");
+      if (img && img.src) window.open(img.src, "_blank", "noopener,noreferrer");
+    };
+
+    // Staff Event Controls: Reveal Day Switch & Countdown
+    document.getElementById("toggleRevealBtn").onclick = async () => {
+      if (!isStaff()) return showToast("สงวนสิทธิ์เฉพาะสตาฟเท่านั้น");
+      const nextState = !publicConfig.revealEnabled;
+      const confirmMsg = nextState
+        ? "🎉 ยืนยันการเปิดโหมด 'เฉลยสายรหัส' ใช่ไหม?\nเมื่อเปิดแล้ว น้องปี 1 ที่กรอกรหัสนิสิตจะเห็นชื่อ รูป และไอจีของพี่รหัสตัวเองทันที!"
+        : "🔒 ยืนยันการปิดโหมดเฉลย (กลับไปซ่อนชื่อพี่รหัสเหมือนเดิม) ใช่ไหม?";
+      if (!confirm(confirmMsg)) return;
+
+      const prev = publicConfig.revealEnabled;
+      publicConfig.revealEnabled = nextState;
+      renderEventControls();
+      renderCountdownBanner();
+      const res = await sheetPost("updateConfig", { revealEnabled: nextState });
+      if (res && res.ok) {
+        showToast(nextState ? "🎉 เปิดโหมดเฉลยสายรหัสแล้ว! น้องดูพี่รหัสตัวเองได้ทันที" : "🔒 ปิดโหมดเฉลยแล้ว (ซ่อนเฉลย 100%)");
+      } else {
+        publicConfig.revealEnabled = prev;
+        renderEventControls();
+        renderCountdownBanner();
+        showToast(`⚠️ ${(res && res.error) || "บันทึกสถานะโหมดเฉลยไม่สำเร็จ"}`);
+      }
+    };
+
+    document.getElementById("saveCountdownBtn").onclick = async () => {
+      if (!isStaff()) return showToast("สงวนสิทธิ์เฉพาะสตาฟเท่านั้น");
+      const dtVal = (document.getElementById("revealDatetimeInput").value || "").trim();
+      if (!dtVal) return showToast("กรุณาเลือกวันและเวลาก่อนบันทึก");
+      const prev = publicConfig.revealDatetime;
+      publicConfig.revealDatetime = dtVal;
+      renderCountdownBanner();
+      const res = await sheetPost("updateConfig", { revealDatetime: dtVal });
+      if (res && res.ok) showToast("⏳ บันทึกเวลานับถอยหลังหน้าแรกแล้ว!");
+      else {
+        publicConfig.revealDatetime = prev;
+        renderCountdownBanner();
+        showToast(`⚠️ ${(res && res.error) || "บันทึกเวลานับถอยหลังไม่สำเร็จ"}`);
+      }
+    };
+
+    document.getElementById("clearCountdownBtn").onclick = async () => {
+      if (!isStaff()) return showToast("สงวนสิทธิ์เฉพาะสตาฟเท่านั้น");
+      const prev = publicConfig.revealDatetime;
+      publicConfig.revealDatetime = "";
+      document.getElementById("revealDatetimeInput").value = "";
+      renderCountdownBanner();
+      const res = await sheetPost("updateConfig", { revealDatetime: "" });
+      if (res && res.ok) showToast("ซ่อนแถบนับถอยหลังหน้าแรกแล้ว");
+      else {
+        publicConfig.revealDatetime = prev;
+        renderCountdownBanner();
+        showToast(`⚠️ ${(res && res.error) || "ซ่อนแถบนับถอยหลังไม่สำเร็จ"}`);
+      }
+    };
 
     // Auth & Staff Modal
     const openStaffPortal = async () => {
@@ -5922,10 +7308,11 @@
         return;
       }
 
-      // Offline / Local mode fallback
+      // Offline / Local mode fallback (case-insensitive)
       let localRole = "";
-      if (inputPass === LOCAL_STAFF_PASSCODE) localRole = "staff";
-      else if (inputPass === LOCAL_SENIOR_PASSCODE) localRole = "senior";
+      const upPass = inputPass.toUpperCase();
+      if (upPass === LOCAL_STAFF_PASSCODE.toUpperCase()) localRole = "staff";
+      else if (upPass === LOCAL_SENIOR_PASSCODE.toUpperCase()) localRole = "senior";
 
       if (localRole) {
         authRole = localRole;
@@ -5948,8 +7335,8 @@
       sessionStorage.removeItem(SS_PASS);
       updateAuthUI();
       staffModal.classList.remove("open");
-      if (sheetUrl) {
-        // Reload public view (without seniorUid) after logout
+      if (sheetUrl && !publicConfig.revealEnabled) {
+        // Reload public view (without seniorUid) after logout while Reveal Day is OFF
         studentsData.forEach(st => { st.seniorUid = ""; });
         saveLocal();
       }
@@ -6174,6 +7561,9 @@
       seniorsData = seniorsData.map(s => ({ ...s, year: promoteYearLabelLocal(s.year), updatedAt: now }));
       studentsData = [];
       publicConfig.academicYear = nextAc;
+      publicConfig.revealEnabled = false;
+      publicConfig.revealDatetime = "";
+      publicConfig.announcement = "";
       selectedMyStudentId = "";
       saveLocal(); refreshUI();
 
@@ -6205,15 +7595,52 @@
     };
     document.getElementById("resetDefaultBtn").onclick = async () => {
       if (!isStaff()) return showToast("สงวนสิทธิ์เฉพาะสตาฟเท่านั้น");
-      if (!confirm("ต้องการแทนที่ข้อมูลปัจจุบันด้วยข้อมูลตัวอย่าง (5 พี่รหัส / 10 น้องใหม่) สำหรับทดสอบใช่ไหม?")) return;
-      studentsData = JSON.parse(JSON.stringify(DEFAULT_STUDENTS));
-      seniorsData = JSON.parse(JSON.stringify(DEFAULT_SENIORS));
+      if (!confirm("ต้องการเพิ่มข้อมูลตัวอย่าง (5 พี่รหัส / 10 น้องใหม่) เข้าไปเพื่อทดสอบใช่ไหม?\n✅ รายชื่อจริงที่มีอยู่แล้วจะไม่ถูกลบ!")) return;
+      const existingSenUids = new Set(seniorsData.map(s => s.uid));
+      const existingStuIds = new Set(studentsData.map(st => st.id));
+      const demoSensToAdd = DEFAULT_SENIORS.filter(s => !existingSenUids.has(s.uid)).map(s => ({ ...s }));
+      const demoStusToAdd = DEFAULT_STUDENTS.filter(st => !existingStuIds.has(st.id)).map(st => ({ ...st, hints: Array.isArray(st.hints) ? st.hints.slice() : [] }));
+      if (!demoSensToAdd.length && !demoStusToAdd.length) {
+        return showToast("มีข้อมูลตัวอย่างอยู่ในระบบครบแล้ว ✅");
+      }
+      seniorsData = [...seniorsData, ...demoSensToAdd];
+      studentsData = [...studentsData, ...demoStusToAdd];
       saveLocal(); refreshUI();
       if (sheetUrl) {
-        const res = await sheetPost("seed", { force: true, seniors: seniorsData, students: studentsData });
-        if (!res || !res.ok) return showToast(`⚠️ ${(res && res.error) || "บันทึกข้อมูลตัวอย่างไม่สำเร็จ"}`);
+        const res = await sheetPost("seed", { merge: true, force: false, seniors: demoSensToAdd, students: demoStusToAdd });
+        if (!res || !res.ok) return showToast(`⚠️ ${(res && res.error) || "เพิ่มข้อมูลตัวอย่างไม่สำเร็จ"}`);
+        if (!res.offline) applyServerPayload(res, true);
       }
-      showToast("ใส่ข้อมูลตัวอย่างเรียบร้อยแล้ว");
+      showToast(`เพิ่มข้อมูลตัวอย่างแล้ว (พี่ +${demoSensToAdd.length}, น้อง +${demoStusToAdd.length}) โดยไม่ลบคนจริง ✅`);
+    };
+    document.getElementById("removeDemoBtn").onclick = async () => {
+      if (!isStaff()) return showToast("สงวนสิทธิ์เฉพาะสตาฟเท่านั้น");
+      const demoSenSet = new Set(DEFAULT_SENIORS.map(s => s.uid));
+      const demoStuSet = new Set(DEFAULT_STUDENTS.map(st => st.id));
+      const foundSens = seniorsData.filter(s => demoSenSet.has(s.uid));
+      const foundStus = studentsData.filter(st => demoStuSet.has(st.id));
+      if (!foundSens.length && !foundStus.length) {
+        return showToast("ไม่มีข้อมูลตัวอย่างค้างอยู่ในระบบแล้ว ✅");
+      }
+      if (!confirm(`ต้องการลบเฉพาะข้อมูลตัวอย่างออกใช่ไหม?\n• พี่ตัวอย่าง: ${foundSens.length} คน\n• น้องตัวอย่าง: ${foundStus.length} คน\n✅ รายชื่อจริงทั้งหมดจะยังคงอยู่ครบไม่ถูกลบ!`)) return;
+      const prevSeniors = seniorsData.slice();
+      const prevStudents = studentsData.slice();
+      seniorsData = seniorsData.filter(s => !demoSenSet.has(s.uid));
+      studentsData = studentsData.filter(st => !demoStuSet.has(st.id));
+      saveLocal(); refreshUI();
+      if (sheetUrl) {
+        const res = await sheetPost("removeDemoData", {
+          seniorUids: Array.from(demoSenSet),
+          studentIds: Array.from(demoStuSet)
+        });
+        if (!res || !res.ok) {
+          seniorsData = prevSeniors; studentsData = prevStudents;
+          saveLocal(); refreshUI();
+          return showToast(`⚠️ ${(res && res.error) || "ลบข้อมูลตัวอย่างไม่สำเร็จ (กรุณาอัปเดต Apps Script เวอร์ชันใหม่ก่อน)"}`);
+        }
+        if (!res.offline) applyServerPayload(res, true);
+      }
+      showToast(`🧹 ลบเฉพาะข้อมูลตัวอย่างออกเรียบร้อย (รายชื่อจริงอยู่ครบทุกคน)!`);
     };
 
     window.addEventListener("resize", initStars);
@@ -6221,8 +7648,14 @@
     // Boot
     initStars();
     requestAnimationFrame(drawStars);
+    updateSoundUI();
     updateAuthUI();
     refreshUI();
+    setInterval(() => {
+      if (document.visibilityState === "visible" && publicConfig.revealDatetime && !publicConfig.revealEnabled) {
+        renderCountdownBanner();
+      }
+    }, 1000);
     if (sheetUrl) {
       if (isAuthed()) fetchAuthedData(false);
       else fetchFromSheet(false);
