@@ -1476,13 +1476,14 @@
     /* Luxury Senior Profile Modal */
     .profile-panel {
       position: relative;
-      width: 100%; max-width: 430px;
+      width: 100%; max-width: 480px;
+      max-height: 92vh; overflow-y: auto;
       border-radius: 26px;
       background: linear-gradient(168deg, #210d42 0%, #110524 100%);
       color: #ffffff;
-      padding: 32px 26px 26px;
+      padding: 30px 24px 24px;
       text-align: center;
-      border: 1px solid rgba(246, 224, 168, 0.42);
+      border: 1px solid rgba(254, 215, 170, 0.42);
       box-shadow: 0 28px 64px rgba(4, 1, 14, 0.82);
     }
     .profile-panel::before {
@@ -1507,8 +1508,28 @@
     .profile-avatar-lg {
       width: 120px; height: 120px; margin: 4px auto 16px;
       border-radius: 50%; padding: 4px;
-      background: linear-gradient(145deg, #f6e0a8, #a78bfa, #d4af5f);
+      background: linear-gradient(145deg, #ffffff 0%, #fb923c 45%, #8b5cf6 100%);
       box-shadow: 0 14px 32px rgba(4, 1, 14, 0.55);
+    }
+    .profile-avatar-lg.is-photo {
+      width: fit-content;
+      max-width: 100%;
+      height: auto;
+      border-radius: 18px;
+      padding: 3px;
+      margin: 6px auto 16px;
+      background: linear-gradient(145deg, #ffffff 0%, #fb923c 48%, #8b5cf6 100%);
+      box-shadow: 0 18px 40px rgba(4, 1, 14, 0.65), 0 0 22px rgba(251, 146, 60, 0.2);
+    }
+    .profile-photo-rect {
+      display: block;
+      width: auto;
+      height: auto;
+      max-width: 100%;
+      max-height: min(56vh, 420px);
+      border-radius: 15px;
+      object-fit: contain;
+      background: #14062b;
     }
     .profile-kicker {
       font-family: 'Cinzel', serif;
@@ -4730,8 +4751,11 @@
     function openSeniorProfile(s) {
       const ig = cleanIg(s.ig);
       viewingSeniorIg = ig;
-      document.getElementById("profAvatar").innerHTML = s.photo
-        ? `<img class="sen-avatar-img" src="${esc(s.photo)}" alt="${esc(s.name)}" />`
+      const profAv = document.getElementById("profAvatar");
+      const hasPhoto = Boolean(s.photo);
+      profAv.classList.toggle("is-photo", hasPhoto);
+      profAv.innerHTML = hasPhoto
+        ? `<img class="profile-photo-rect" src="${esc(s.photo)}" alt="${esc(s.name)}" />`
         : `<div class="sen-avatar-fallback"><span class="nu-logo" aria-hidden="true"></span></div>`;
       document.getElementById("profYear").textContent = formatSeniorYearBadge(s.year);
       document.getElementById("profName").textContent = s.name;
@@ -4810,19 +4834,27 @@
         reader.onload = ev => {
           const img = new Image();
           img.onload = () => {
-            const sz = Math.min(img.width, img.height);
-            const sx = (img.width - sz) / 2;
-            const sy = (img.height - sz) / 2;
-            const encode = (dim, q) => {
+            // Preserve original aspect ratio (no square crop!) while staying safely under Google Sheets 50,000-char cell limit
+            const encode = (maxDim, q) => {
+              const scale = Math.min(1, maxDim / Math.max(img.width, img.height));
+              const w = Math.max(1, Math.round(img.width * scale));
+              const h = Math.max(1, Math.round(img.height * scale));
               const c = document.createElement("canvas");
-              c.width = dim; c.height = dim;
-              c.getContext("2d").drawImage(img, sx, sy, sz, sz, 0, 0, dim, dim);
+              c.width = w; c.height = h;
+              c.getContext("2d").drawImage(img, 0, 0, w, h);
               return c.toDataURL("image/jpeg", q);
             };
-            // Keep safely under Google Sheets 50,000-char cell limit
-            let dataUrl = encode(240, 0.70);
-            if (dataUrl.length > 44000) dataUrl = encode(200, 0.58);
-            if (dataUrl.length > 44000) dataUrl = encode(160, 0.48);
+            const steps = [
+              [520, 0.78],
+              [440, 0.72],
+              [360, 0.65],
+              [300, 0.56],
+              [240, 0.48]
+            ];
+            let dataUrl = encode(steps[0][0], steps[0][1]);
+            for (let i = 1; i < steps.length && dataUrl.length > 44000; i++) {
+              dataUrl = encode(steps[i][0], steps[i][1]);
+            }
             resolve(dataUrl);
           };
           img.onerror = reject; img.src = ev.target.result;
